@@ -1,4 +1,4 @@
-# **DEVELOPING EMBEDDED LINUX APPLICATIONS WITH THE STM32MP157F-DK2 DISCOVERY BOARD **
+# DEVELOPING EMBEDDED LINUX APPLICATIONS WITH THE STM32MP157F-DK2 DISCOVERY BOARD 
 
 ## **1. Overview**
 The object of this project is to assess the efficiency of a custom written Linux Kernel Module (device driver) running on a Raspberry Pi Linux system, and compare its data sampling capability with that of a common Microcontroller unit (MCU) - the Atmega328p - found on the Arduino Uno platform. The performance of the device driver is also compared with the use of the Broadcom library module BCM2835 for accessing the Raspberry Pi SPI controller from Linux user-space.
@@ -15,12 +15,14 @@ The signal is processed through a high pass filter and dc offset configuration b
 <br>
 
 ## **3. I2C APPLICATION**
+TBD
 
 
 ## **4. SPI APPLICATION**
-
+TBD
 
 ## **5. HYBRID APPLICATION USING CORTEX A7 and CORTEX M4**
+TBD
 
 ## **6. Conclusions**
 The MCP3008_LKM software running on the RPI Linux platform at a SPI clock frequency of 1.37MHz provides a maximum sampling rate of around 35kHz. Respectable speech recognition can be performed on audio data sampled at 11kHz with 16-bit resolution although, of course, the MCP3008 operates at 10-bit resolution. This is certainly more than adequate for effective sampling of biological data signals in the range 1-200Hz. Since a Linux platform provides a file system and the RPI hardware provides good graphics processing ability, it is a good option for relatively high speed sampling and good graphics display. The signal trace in Video 2.1.1 represents a signal of frequency 500Hz sampled at around 35KHz. It provides a good consistent display. The software code for the MCP3008 functionality has been provided with conditional compiler directives to enable the building of shared libraries for either a  Linux-based system or an Android-based system. The Android compiler directives allow for Java Native Interface (JNI) compilation, so as C native code can interface with an Android App running within a JVM environment. We will investigate how well an Android configuration (built with AOSP) can run on the Raspberry Pi, and how the sampling and graphics capabilities compare with the Raspbian Linux distribution.      
