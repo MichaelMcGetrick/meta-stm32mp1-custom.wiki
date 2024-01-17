@@ -72,7 +72,7 @@ TBD
 ## **4. Setting up an SPI Application**
 TBD
 
-## **5. Implement Qt5 for data display**
+## **5. Implement Qt5 for Display of Real Time Data**
 TBD
 
 ## **6. Developing a hybrid Cortex A7 and Cortex M4 Application**
