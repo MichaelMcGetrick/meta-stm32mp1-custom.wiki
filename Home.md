@@ -6,6 +6,7 @@
 ## **2. WiFi Connectivity**
 An important consideration for modern Internet of Things (IOT) embedded systems is to have reliable WiFi connectivity ability.
 The STM32MP157f-dk2 board has an on board Wifi chip. The associated device tree node is indicated below: <br>
+<br>
 /* Wifi */
 &sdmmc2 {
 	
@@ -33,22 +34,24 @@ We can configure the Wifi device driver in the Linux MenuConfig utility by runni
 <br>
 <img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/menuconfig1.png" width=75% height=75%>
 
-**Figure 1.1: Setting up the Broadcom FullMAC WLAN driver in Menuconfig**
+**Figure 2.1: Setting up the Broadcom FullMAC WLAN driver in Menuconfig**
 
 <br>
-Figure 1.1 shows the Menuconfig utility. One must navigate to Device Drivers -> Network device support -> Wireless LAN -> Broadcom devices and configure the Broadcom FullMAC WLAN driver with [M] to ensure that it will be initialised as a loadable kernel module. 
+Figure 2.1 shows the Menuconfig utility. One must navigate to Device Drivers -> Network device support -> Wireless LAN -> Broadcom devices and configure the Broadcom FullMAC WLAN driver with [M] to ensure that it will be initialised as a loadable kernel module. 
 
 A complete description of the WLAN setup for STM32MP15x lines may be found at 
 
 https://wiki.st.com/stm32mpu/wiki/WLAN_overview.
 <br>
+<br>
 To ensure that Wifi is enabled on the target, and that the correct Wifi firmware is installed, we need to add the following to the custom_image.bb file located at meta-stm32-custom/recipes-core/images: <br>
+<br>
 DISTRO_FEATURES:append = " wifi" <br>
 IMAGE_INSTALL:append = " linux-firmware-bluetooth-bcm4343" <br>
 IMAGE_INSTALL:append = " linux-firmware-bcm43430" <br>
 KERNEL_MODULE_AUTOLOAD +=  "brcmfmac" <br>
 
-The firmware files are placed in /lib/firmware/brcm. <br>
+In the target, the firmware files are placed in /lib/firmware/brcm. <br>
 
  
 Finally, before building the Linux image for the STM32157f-dk2 target, the access credentials for the WiFi access point need to be set. From the meta-stm32mp1-custom folder on the development machine, run the command: <br>
@@ -63,7 +66,7 @@ TBD
 
 <img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/i2cdetect_tool.png" width=75% height=75%>
 
-**Figure 1.1: Output of i2cdetect Tool showing the i2c addesses for the DS3231 Module **
+**Figure 3.1: Output of i2cdetect Tool showing the i2c addesses for the DS3231 Module **
 
 
 ## **4. SPI APPLICATION**
