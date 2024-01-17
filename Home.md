@@ -49,6 +49,7 @@ IMAGE_INSTALL:append = " linux-firmware-bluetooth-bcm4343" <br>
 IMAGE_INSTALL:append = " linux-firmware-bcm43430" <br>
 KERNEL_MODULE_AUTOLOAD +=  "brcmfmac" <br>
 
+The firmware files are placed in /lib/firmware/brcm. <br>
 
  
 Finally, before building the Linux image for the STM32157f-dk2 target, the access credentials for the WiFi access point need to be set. From the meta-stm32mp1-custom folder on the development machine, run the command: <br>
