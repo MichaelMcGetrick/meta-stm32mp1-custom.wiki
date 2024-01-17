@@ -30,9 +30,7 @@ We can configure the Wifi device driver in the Linux MenuConfig utility by runni
 <b>bitbake -c menuconfig virtual/kernel</b>
 <br>
 
-
-[[https://github.com/MichaelMcGetrick/wiki_images/blob/master/menuconfig1.png]]
-
+<!--- [[https://github.com/MichaelMcGetrick/wiki_images/blob/master/menuconfig1.png]] --->
 <br>
 <img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/menuconfig1.png" width=75% height=75%>
 
