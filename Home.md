@@ -42,11 +42,8 @@ Figure 1.1 shows the Menuconfig utility. One must navigate to Device Drivers -> 
 https://wiki.st.com/stm32mpu/wiki/WLAN_overview.
 
  
-  
-
-
  
-Finnaly, before building the Linux image for the STM32157f-dk2 target, the access credentials for the WiFi access point need to be set. From the meta-stm32mp1-custom folder on the development machine, run the command: <br> <br>
+Finally, before building the Linux image for the STM32157f-dk2 target, the access credentials for the WiFi access point need to be set. From the meta-stm32mp1-custom folder on the development machine, run the command: <br>
 <b>wpa_passphrase SSID PASSWORD >> recipes-connectivity/wpa-supplicant/files/wpa_supplicant-wlan0.conf</b> <br>
 providing the relevant values for SSID and PASSWORD. The placeholder network placeholder code in wpa_supplicant-wlan0.conf may now be removed.
 <br>
