@@ -66,10 +66,10 @@ TBD
 
 <img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/i2cdetect_tool.png" width=75% height=75%>
 
-**Figure 3.1: Output of i2cdetect Tool showing the i2c addesses for the DS3231 Module **
+<b>Figure 3.1: Output of i2cdetect Tool showing the i2c addesses for the DS3231 Module</b>
 
 
-## **4. SPI APPLICATION**
+## **4. Setting up an SPI Application**
 TBD
 
 ## **5. HYBRID APPLICATION USING CORTEX A7 and CORTEX M4**
