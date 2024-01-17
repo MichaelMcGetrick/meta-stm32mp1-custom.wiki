@@ -76,4 +76,4 @@ TBD
 TBD
 
 ## **6. Developing a hybrid Cortex A7 and Cortex M4 Application**
-The MCP3008_LKM software running on the RPI Linux platform at a SPI clock frequency of 1.37MHz provides a maximum sampling rate of around 35kHz. Respectable speech recognition can be performed on audio data sampled at 11kHz with 16-bit resolution although, of course, the MCP3008 operates at 10-bit resolution. This is certainly more than adequate for effective sampling of biological data signals in the range 1-200Hz. Since a Linux platform provides a file system and the RPI hardware provides good graphics processing ability, it is a good option for relatively high speed sampling and good graphics display. 
+TBD
