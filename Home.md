@@ -1,8 +1,7 @@
-# DEVELOPING EMBEDDED LINUX APPLICATIONS WITH THE STM32MP157F-DK2 DISCOVERY BOARD 
+#  Developing Embedded Linux Applications with the STM32MP157F-DK2 Discovery Board
 
 ## **1. Overview**
 
-# Developing Embedded Linux Applications with the STM32MP157F-DK2 Discovery Board
         
 ## **2. WiFi Connectivity**
 An important consideration for modern Internet of Things (IOT) embedded systems is to have reliable WiFi connectivity ability.
