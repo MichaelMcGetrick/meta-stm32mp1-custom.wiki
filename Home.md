@@ -61,6 +61,10 @@ providing the relevant values for SSID and PASSWORD. The placeholder network pla
 ## **3. Setting up an I2C Application**
 TBD
 
+<img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/i2cdetect_tool.png" width=75% height=75%>
+
+**Figure 1.1: Output of i2cdetect Tool showing the i2c addesses for the DS3231 Module **
+
 
 ## **4. SPI APPLICATION**
 TBD
