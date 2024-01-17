@@ -24,7 +24,7 @@ The STM32MP157f-dk2 board has an on board Wifi chip. The associated device tree 
 };
 
 It is seen that the bcrmf device interfaces with the host via SDIO and the SDMMC2 controller. 
-The Wifi chip runs in FullMAC mode, so the Broadcom device driver must also offload firmware to the WiFI chip.
+The Murata Wifi chip runs in FullMAC mode, so the Broadcom device driver must also offload firmware to the WiFI chip.
 We can configure the Wifi device driver in the Linux MenuConfig utility by running 
 
 <b>bitbake -c menuconfig virtual/kernel</b>
@@ -44,6 +44,7 @@ https://wiki.st.com/stm32mpu/wiki/WLAN_overview.
  
  
 Finally, before building the Linux image for the STM32157f-dk2 target, the access credentials for the WiFi access point need to be set. From the meta-stm32mp1-custom folder on the development machine, run the command: <br>
+<br>
 <b>wpa_passphrase SSID PASSWORD >> recipes-connectivity/wpa-supplicant/files/wpa_supplicant-wlan0.conf</b> <br>
 <br>
 providing the relevant values for SSID and PASSWORD. The placeholder network placeholder code in wpa_supplicant-wlan0.conf may now be removed.
