@@ -28,6 +28,10 @@ The Wifi chip runs in FullMAC mode, so the Broadcom device driver must also offl
 We can configure the Wifi device driver in the Linux MenuConfig utility by running 
 
 <b>bitbake -c menuconfig virtual/kernel</b>
+
+Figure 1 shows the MenuConfig utility. One must navigate to Device Drivers -> Network device support -> Wireless LAN -> Broadcom devices and configure the Broadcom FullMAC WLAN driver with [M].
+
+ 
   
 
 
