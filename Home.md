@@ -6,7 +6,7 @@
         
 ## **2. WiFi Connectivity**
 An important consideration for modern Internet of Things (IOT) embedded systems is to have reliable WiFi connectivity ability.
-The STM32MP157f-dk2 board has an on board Wifi chip. The associated device tree node is indicated below:
+The STM32MP157f-dk2 board has an on board Wifi chip. The associated device tree node is indicated below: <br>
 /* Wifi */
 &sdmmc2 {
 	
@@ -28,15 +28,17 @@ The Wifi chip runs in FullMAC mode, so the Broadcom device driver must also offl
 We can configure the Wifi device driver in the Linux MenuConfig utility by running 
 
 <b>bitbake -c menuconfig virtual/kernel</b>
-
+<br>
 
 
 [[https://github.com/MichaelMcGetrick/wiki_images/blob/master/menuconfig1.png]]
 
 **Figure 1.1: Setting up the Broadcom FullMAC WLAN driver in MenuConfig**
 
+<br>
+Figure 1.1 shows the MenuConfig utility. One must navigate to Device Drivers -> Network device support -> Wireless LAN -> Broadcom devices and configure the Broadcom FullMAC WLAN driver with [M]. A complete description of the WLAN setup for STM32MP15x lines may be found at <br>
 
-Figure 1.1 shows the MenuConfig utility. One must navigate to Device Drivers -> Network device support -> Wireless LAN -> Broadcom devices and configure the Broadcom FullMAC WLAN driver with [M].
+[Link Text](https://wiki.st.com/stm32mpu/wiki/WLAN_overview).
 
  
   
