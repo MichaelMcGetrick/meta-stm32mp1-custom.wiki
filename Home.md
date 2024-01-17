@@ -33,12 +33,12 @@ We can configure the Wifi device driver in the Linux MenuConfig utility by runni
 
 [[https://github.com/MichaelMcGetrick/wiki_images/blob/master/menuconfig1.png]]
 
-**Figure 1.1: Setting up the Broadcom FullMAC WLAN driver in MenuConfig**
+**Figure 1.1: Setting up the Broadcom FullMAC WLAN driver in Menuconfig**
 
 <br>
-Figure 1.1 shows the MenuConfig utility. One must navigate to Device Drivers -> Network device support -> Wireless LAN -> Broadcom devices and configure the Broadcom FullMAC WLAN driver with [M]. A complete description of the WLAN setup for STM32MP15x lines may be found at <br>
+Figure 1.1 shows the Menuconfig utility. One must navigate to Device Drivers -> Network device support -> Wireless LAN -> Broadcom devices and configure the Broadcom FullMAC WLAN driver with [M]. A complete description of the WLAN setup for STM32MP15x lines may be found at 
 
-[Link Text](https://wiki.st.com/stm32mpu/wiki/WLAN_overview).
+(https://wiki.st.com/stm32mpu/wiki/WLAN_overview).
 
  
   
