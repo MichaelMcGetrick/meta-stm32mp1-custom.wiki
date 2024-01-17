@@ -31,7 +31,7 @@ We can configure the Wifi device driver in the Linux MenuConfig utility by runni
 
 
 
-[[https://github.com/MichaelMcGetrick/Simple-Graphics/blob/master/images/freq_response_white.png]]
+[[https://github.com/MichaelMcGetrick/wiki_images/blob/master/menuconfig1.png]]
 
 **Figure 1.1: Setting up the Broadcom FullMAC WLAN driver in MenuConfig**
 
