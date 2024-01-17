@@ -29,6 +29,10 @@ We can configure the Wifi device driver in the Linux MenuConfig utility by runni
 
 <b>bitbake -c menuconfig virtual/kernel</b>
 
+
+![Frequency Response](https://github.com/MichaelMcGetrick/Simple-Graphics/blob/master/images/freq_response_white.png)
+
+
 Figure 1 shows the MenuConfig utility. One must navigate to Device Drivers -> Network device support -> Wireless LAN -> Broadcom devices and configure the Broadcom FullMAC WLAN driver with [M].
 
  
