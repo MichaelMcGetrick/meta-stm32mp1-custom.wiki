@@ -78,7 +78,11 @@ Similarly, a recipe to install wpa_supplicant and configure the Wifi to start au
 
 
 ## **4. Setting up an I2C Application**
-TBD
+
+<img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/ds3231_on.jpg" width=75% height=75%>
+
+<br>
+<br>
 
 <img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/i2cdetect_tool.png" width=75% height=75%>
 
