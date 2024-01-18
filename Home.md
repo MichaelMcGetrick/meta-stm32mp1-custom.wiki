@@ -83,7 +83,7 @@ The STM32MP1 offers 6 I2C controller buses. On the discovery board, some of the 
 **4.1: PIN Configuration and adding to the Device Tree**
 
 <img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/ds3231_on.jpg" width=73% height=73%>
-
+<b>Figure 4.1: STM32MP157F-DK2 connected to DS3231 Module via I2C bus</b>
 <br>
 <br>
 
