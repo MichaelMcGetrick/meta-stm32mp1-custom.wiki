@@ -96,15 +96,17 @@ The STM32MP1 offers 6 I2C controller buses. On the discovery board, some of the 
 During development activity it is useful to check that the I2C bus is functioning properly. The Linux I2C tools are useful for this.
 The local.conf file in build-mp1/conf provides <br> 
 IMAGE_INSTALL:append = " i2c-tools" <br>
-in order to bake these tools into the Linux image. Figure 4.2 shows the output of running the facility <b>i2cdetect</b>
+in order to bake these tools into the Linux image. Figure 4.2 shows the output of running the <b>i2cdetect</b> facility.
 <br>
 
 <img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/i2cdetect_tool.png" width=75% height=75%>
 
 <b>Figure 4.2: Output of i2cdetect Tool showing the i2c addesses for the DS3231 Module</b>
 <br>
-The relevant I2C bus can be found by running i2cdetect -l, which will list all of the I2c buses available. It is seen that i2c-1 is related to the host I2C controller at memory location 0x40015000 (as indicated by the STM32MP157x datasheet [ref]. <br>
-Running i2cdetect -y 1 for this bus shows the i2c addresses of peripherals on this bus. The addresses given are 0x57 and 0x68 which are the addresses for the EEPROM and RTC locations respectively on the DS3231 module [datasheet ref here].  
+The relevant I2C bus can be found by running <b>i2cdetect -l</b>, which will list all of the I2c buses available. It is seen that i2c-1 is related to the host I2C controller at memory location 0x40015000 (as indicated by the STM32MP157x datasheet [ref]. <br>
+Running <b>i2cdetect -y 1</br> for this bus shows the i2c addresses of peripherals on this bus. The addresses given are 0x57 and 0x68 which are the addresses for the EEPROM and RTC locations respectively on the DS3231 module [datasheet ref here].  
+<br>
+<br>
 
 **4.3: Running an I2C Application**
 <img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/i2c_app.png" width=75% height=75%>
