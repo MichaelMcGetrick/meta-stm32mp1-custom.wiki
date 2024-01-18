@@ -2,12 +2,14 @@
 
 ## **1. Overview**
 
+## **2. Flashing the SD Card**
         
-## **2. WiFi Connectivity**
+## **3. WiFi Connectivity**
 An important consideration for modern Internet of Things (IOT) embedded systems is to have reliable WiFi connectivity ability.
 The STM32MP157f-dk2 board has an on board Wifi chip. The associated device tree node is indicated below: <br>
 <br>
-/* Wifi */
+/* Wifi *<br>
+/
 &sdmmc2 {
 	
 	...
@@ -61,7 +63,7 @@ Finally, before building the Linux image for the STM32157f-dk2 target, the acces
 providing the relevant values for SSID and PASSWORD. The placeholder network placeholder code in wpa_supplicant-wlan0.conf may now be removed.
 <br>
 
-## **3. Setting up an I2C Application**
+## **4. Setting up an I2C Application**
 TBD
 
 <img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/i2cdetect_tool.png" width=75% height=75%>
@@ -69,11 +71,6 @@ TBD
 <b>Figure 3.1: Output of i2cdetect Tool showing the i2c addesses for the DS3231 Module</b>
 
 
-## **4. Setting up an SPI Application**
+## **5. Implement Qt5 for Display of Real Time Data on an SPI Bus**
 TBD
 
-## **5. Implement Qt5 for Display of Real Time Data**
-TBD
-
-## **6. Developing a hybrid Cortex A7 and Cortex M4 Application**
-TBD
