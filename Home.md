@@ -4,7 +4,7 @@
 
 ## **2. Flashing the SD Card**
         
-## **3. WiFi Connectivity**
+## **3. Wifi Connectivity**
 An important consideration for modern Internet of Things (IOT) embedded systems is to provide support for WiFi connectivity.
 The STM32MP157f-dk2 board has an on board Wifi chip. The associated device tree node is indicated below: <br>
 <br>
@@ -25,6 +25,7 @@ The STM32MP157f-dk2 board has an on board Wifi chip. The associated device tree 
 	};
 };
 
+## **3.1  Configuring the Linux Kernel**
 It is seen that the bcrmf device interfaces with the host via SDIO and the SDMMC2 controller. 
 The Murata Wifi chip runs in FullMAC mode, so the Broadcom device driver must also offload firmware to the WiFI chip.
 We can configure the Wifi device driver in the Linux MenuConfig utility by running 
