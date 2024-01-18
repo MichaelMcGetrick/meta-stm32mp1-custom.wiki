@@ -1,4 +1,4 @@
-#  Developing a Custom Embedded Linux Image with Yocto for the STM32MP157F-DK2 Discovery Board
+#  Developing a Custom Embedded Linux Image with Yocto for the STM32MP157F-DK2 Board
 
 ## **1. Overview**
 
