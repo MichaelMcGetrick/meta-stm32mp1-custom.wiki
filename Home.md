@@ -96,8 +96,7 @@ The STM32MP1 offers 6 I2C controller buses. On the discovery board, some of the 
 During development activity it is useful to check that the I2C bus is functioning properly. The Linux I2C tools are useful for this.
 The local.conf file in build-mp1/conf provides <br> 
 IMAGE_INSTALL:append = " i2c-tools" <br>
-in order to bake these tools into the Linux image. Figure 4.2 shows the output of running the facility <br>
-i2cdetect -y 1
+in order to bake these tools into the Linux image. Figure 4.2 shows the output of running the facility <b>i2cdetect</b>
 <br>
 
 <img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/i2cdetect_tool.png" width=75% height=75%>
