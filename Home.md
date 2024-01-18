@@ -50,14 +50,14 @@ https://wiki.st.com/stm32mpu/wiki/WLAN_overview.
 <br>
 
 #### **3.2  Enabling Wifi and building Wifi Firmware**
-To ensure that Wifi is enabled on the target, and that the correct Wifi firmware is installed, we need to add the following to the custom_image.bb file located at meta-stm32-custom/recipes-core/images: <br>
+To ensure that Wifi is enabled on the target, and that the correct Wifi firmware is installed, the following entries may be found in the custom_image.bb file located at meta-stm32-custom/recipes-core/images: <br>
 <br>
 DISTRO_FEATURES:append = " wifi" <br>
 IMAGE_INSTALL:append = " linux-firmware-bluetooth-bcm4343" <br>
 IMAGE_INSTALL:append = " linux-firmware-bcm43430" <br>
 KERNEL_MODULE_AUTOLOAD +=  "brcmfmac" <br>
 
-In the target, the firmware files are placed in /lib/firmware/brcm. <br>
+The Murata module also incorporates Bluetooth in the chipset, so the appropriate firmware must also be installed for this. In the target, the firmware files are placed in /lib/firmware/brcm. <br>
 
 <a id="wpa_pw"><h4>3.3  Configuring WLAN Network Access Credentials</h4></a>
 Before building the Linux image for the STM32157f-dk2 target, the access credentials for the WiFi access point need to be set. From the meta-stm32mp1-custom folder on the development machine, run the command: <br>
@@ -73,8 +73,8 @@ Accordingly, the entry <br>
 INIT_MANAGER = "systemd" <br>
 may be found in directory build-mp1/conf/local.conf. <br>
 A recipe to install the network configuration file 51-wireless.network may be found in <a href="https://github.com/MichaelMcGetrick/meta-stm32mp1-custom/blob/master/recipes-core/systemd-conf/systemd-conf_%25.bbappend">systemd_conf_%.bbappend</a>. <br>
-Similarly, a recipe to install wpa_supplicant and configure the Wifi to start automatically on bootup may be found at <a href="https://github.com/MichaelMcGetrick/meta-stm32mp1-custom/blob/master/recipes-connectivity/wpa-supplicant/wpa-supplicant_%25.bbappend">wpa-supplicant_%.bbappend</a>.
-
+Similarly, a recipe to install wpa_supplicant and configure the Wifi to start automatically on bootup may be found at <a href="https://github.com/MichaelMcGetrick/meta-stm32mp1-custom/blob/master/recipes-connectivity/wpa-supplicant/wpa-supplicant_%25.bbappend">wpa-supplicant_%.bbappend</a>. <br>
+The recipe sets up a symbolic link to systemd/system/multi-user.target.wants/ directory to ensure that the service will be started.
 <br>
 <br>
 
