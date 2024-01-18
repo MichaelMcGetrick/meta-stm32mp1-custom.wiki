@@ -1,4 +1,4 @@
-#  Developing Embedded Linux Applications with the STM32MP157F-DK2 Discovery Board
+#  Developing Embedded Linux Applications with Yocto for the STM32MP157F-DK2 Discovery Board
 
 ## **1. Overview**
 
