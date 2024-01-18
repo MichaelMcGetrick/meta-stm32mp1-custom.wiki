@@ -47,6 +47,8 @@ A complete description of the WLAN setup for STM32MP15x lines may be found at
 https://wiki.st.com/stm32mpu/wiki/WLAN_overview.
 <br>
 <br>
+
+#### **3.2  Enabling Wifi and building Wifi Firmware**
 To ensure that Wifi is enabled on the target, and that the correct Wifi firmware is installed, we need to add the following to the custom_image.bb file located at meta-stm32-custom/recipes-core/images: <br>
 <br>
 DISTRO_FEATURES:append = " wifi" <br>
@@ -56,7 +58,8 @@ KERNEL_MODULE_AUTOLOAD +=  "brcmfmac" <br>
 
 In the target, the firmware files are placed in /lib/firmware/brcm. <br>
 
- 
+
+#### **3.3  Configuring WLAN Network Access Credentials** 
 Finally, before building the Linux image for the STM32157f-dk2 target, the access credentials for the WiFi access point need to be set. From the meta-stm32mp1-custom folder on the development machine, run the command: <br>
 <br>
 <b>wpa_passphrase SSID PASSWORD >> recipes-connectivity/wpa-supplicant/files/wpa_supplicant-wlan0.conf</b> <br>
