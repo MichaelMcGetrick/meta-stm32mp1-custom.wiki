@@ -102,6 +102,10 @@ The STM32MP1 offers 6 I2C controller buses. On the discovery board, some of the 
 <br>
 
 **4.3: Running an I2C Application**
+<img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/i2c_app.png" width=75% height=75%>
+<b>Figure 4.2: Minicom Session showing showing output for the i2c app</b>
+
+
 <br>
 <br>
 
