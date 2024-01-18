@@ -74,7 +74,7 @@ INIT_MANAGER = "systemd" <br>
 may be found in directory build-mp1/conf/local.conf. <br>
 A recipe to provide for auto start of the WLAN interface may be found in the file systemd_conf_%.bbappend, which is located at meta-stm32mp1-custom/recipes-core/systemd_conf. <br>
 
-<a href="https://github.com/MichaelMcGetrick/meta-stm32mp1-custom/recipes-core/systemd-conf/systemd_conf_%.bbappend">systemd_conf_%.bbappend</a>
+<a href="https://github.com/MichaelMcGetrick/meta-stm32mp1-custom/blob/master/recipes-core/systemd-conf/systemd-conf_%25.bbappend">systemd_conf_%.bbappend</a>
 
 
 
