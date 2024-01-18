@@ -68,6 +68,14 @@ providing the relevant values for SSID and PASSWORD. The placeholder network pla
 <br>
 <br>
 <a id="systemd"><h4>3.4 Systemd and Auto start for Wifi</h4></a>
+The preferred system initialisation process for STM is systemd (see ref). Systemd incorporates networkd which has an inbuilt dhclient. <br>
+Accordingly, the entry <br>
+INIT_MANAGER = "systemd" <br>
+may be found in directory build-mp1/conf/local.conf. <br>
+A recipe to provide for auto start of the WLAN interface may be found in the file systemd_conf_%.bbappend located at meta-stm32mp1-custom/recipes-core/systemd_conf
+
+
+
 
 ## **4. Setting up an I2C Application**
 TBD
