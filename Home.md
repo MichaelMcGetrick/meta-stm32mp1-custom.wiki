@@ -60,13 +60,14 @@ KERNEL_MODULE_AUTOLOAD +=  "brcmfmac" <br>
 In the target, the firmware files are placed in /lib/firmware/brcm. <br>
 
 <a id="wpa_pw"><h4>3.3  Configuring WLAN Network Access Credentials</h4></a>
-<!--- #### **3.3  Configuring WLAN Network Access Credentials**] ---> 
-Finally, before building the Linux image for the STM32157f-dk2 target, the access credentials for the WiFi access point need to be set. From the meta-stm32mp1-custom folder on the development machine, run the command: <br>
+Before building the Linux image for the STM32157f-dk2 target, the access credentials for the WiFi access point need to be set. From the meta-stm32mp1-custom folder on the development machine, run the command: <br>
 <br>
 <b>wpa_passphrase SSID PASSWORD >> recipes-connectivity/wpa-supplicant/files/wpa_supplicant-wlan0.conf</b> <br>
 <br>
 providing the relevant values for SSID and PASSWORD. The placeholder network placeholder code in wpa_supplicant-wlan0.conf may now be removed.
 <br>
+<br>
+<a id="systemd"><h4>3.4 Systemd and Auto start for Wifi</h4></a>
 
 ## **4. Setting up an I2C Application**
 TBD
