@@ -90,4 +90,5 @@ TBD
 
 ### **References**
 <a id="1" href="https://wiki.st.com/stm32mpu/wiki/WLAN_overview">1. https://wiki.st.com/stm32mpu/wiki/WLAN_overview</a>
+<a id="2" href="https://wiki.st.com/stm32mpu/wiki/WLAN_overview">2. https://wiki.st.com/stm32mpu/wiki/WLAN_overview</a>
 .
