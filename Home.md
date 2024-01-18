@@ -80,7 +80,9 @@ Similarly, a recipe to install wpa_supplicant and configure the Wifi to start au
 ## **4. Setting up an I2C Application**
 The STM32MP1 offers 6 I2C controller buses. On the discovery board, some of the alternate function pins can be configured for I2C which can be routed to either a breaker Raspberry Pi pin header or an Arduino pin header [3]. 
 <br>
+<br>
 **4.1: PIN Configuration and adding to the Device Tree**
+<br>
 
 <img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/ds3231_on.jpg" width=73% height=73%>
 <b>Figure 4.1: STM32MP157F-DK2 connected to DS3231 Module via I2C bus</b>
