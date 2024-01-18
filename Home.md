@@ -68,7 +68,7 @@ providing the relevant values for SSID and PASSWORD. The placeholder network pla
 <br>
 <br>
 <a id="systemd"><h4>3.4 Systemd and automatic configuration for Wifi at startup</h4></a>
-The preferred system initialisation process for STM is systemd (see ref). Systemd incorporates networkd which has an inbuilt dhclient. <br>
+The preferred system initialisation process for the STM32mp13x and STM32mp15x board lines is systemd (see ref). Systemd incorporates networkd which has an inbuilt DHCP client. <br>
 Accordingly, the entry <br>
 INIT_MANAGER = "systemd" <br>
 may be found in directory build-mp1/conf/local.conf. <br>
@@ -89,3 +89,5 @@ TBD
 ## **5. Implement Qt5 for Display of Real Time Data on an SPI Bus**
 TBD
 
+## **6. References**
+TBD
