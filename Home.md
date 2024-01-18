@@ -29,7 +29,7 @@ The STM32MP157f-dk2 board has an on board Wifi chip. The associated device tree 
 #### **3.1  Configuring the Linux Kernel**
 It is seen that the bcrmf device interfaces with the host via SDIO and the SDMMC2 controller. 
 The Murata Wifi chip runs in FullMAC mode, so the Broadcom device driver must also offload firmware to the WiFI chip.
-We can configure the Wifi device driver in the Linux MenuConfig utility by running 
+We can configure the Wifi device driver in the Linux Menuconfig utility by running 
 
 <b>bitbake -c menuconfig virtual/kernel</b>
 <br>
@@ -38,12 +38,12 @@ We can configure the Wifi device driver in the Linux MenuConfig utility by runni
 <br>
 <img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/menuconfig1.png" width=75% height=75%>
 
-**Figure 3.1: Setting up the Broadcom FullMAC WLAN driver in Menuconfig**
+**Figure 3.1: Setting up the Broadcom FullMAC WLAN driver in Linux Menuconfig**
 
 <br>
 Figure 3.1 shows the Menuconfig utility. One must navigate to Device Drivers -> Network device support -> Wireless LAN -> Broadcom devices and configure the Broadcom FullMAC WLAN driver with [M] to ensure that it will be initialised as a loadable kernel module. 
 
-A complete description of WLAN kernel configuration for STM32MP15x lines may be found at <a href="#1">[1]</a>.
+A complete description of WLAN kernel configuration for STM32MP13x and STM32MP15x lines may be found at <a href="#1">[1]</a>.
 
 <br>
 <br>
