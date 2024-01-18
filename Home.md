@@ -89,5 +89,5 @@ TBD
 ## **5. Implement Qt5 for Display of Real Time Data on an SPI Bus**
 TBD
 
-## ***References***
+### **References**
 TBD
