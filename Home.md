@@ -72,8 +72,7 @@ The preferred system initialisation process for the STM32mp13x and STM32mp15x bo
 Accordingly, the entry <br>
 INIT_MANAGER = "systemd" <br>
 may be found in directory build-mp1/conf/local.conf. <br>
-A recipe to install the network configuration file may be found in <a href="https://github.com/MichaelMcGetrick/meta-stm32mp1-custom/blob/master/recipes-core/systemd-conf/systemd-conf_%25.bbappend">systemd_conf_%.bbappend</a>
-, which is located at meta-stm32mp1-custom/recipes-core/systemd_conf. <br>
+A recipe to install the network configuration file 51-wireless.network may be found in <a href="https://github.com/MichaelMcGetrick/meta-stm32mp1-custom/blob/master/recipes-core/systemd-conf/systemd-conf_%25.bbappend">systemd_conf_%.bbappend</a>.
 
 
 
