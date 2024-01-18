@@ -5,7 +5,7 @@
 ## **2. Flashing the SD Card**
         
 ## **3. WiFi Connectivity**
-An important consideration for modern Internet of Things (IOT) embedded systems is to have reliable WiFi connectivity ability.
+An important consideration for modern Internet of Things (IOT) embedded systems is to provide support for WiFi connectivity.
 The STM32MP157f-dk2 board has an on board Wifi chip. The associated device tree node is indicated below: <br>
 <br>
 /* Wifi *<br>
@@ -36,10 +36,10 @@ We can configure the Wifi device driver in the Linux MenuConfig utility by runni
 <br>
 <img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/menuconfig1.png" width=75% height=75%>
 
-**Figure 2.1: Setting up the Broadcom FullMAC WLAN driver in Menuconfig**
+**Figure 3.1: Setting up the Broadcom FullMAC WLAN driver in Menuconfig**
 
 <br>
-Figure 2.1 shows the Menuconfig utility. One must navigate to Device Drivers -> Network device support -> Wireless LAN -> Broadcom devices and configure the Broadcom FullMAC WLAN driver with [M] to ensure that it will be initialised as a loadable kernel module. 
+Figure 3.1 shows the Menuconfig utility. One must navigate to Device Drivers -> Network device support -> Wireless LAN -> Broadcom devices and configure the Broadcom FullMAC WLAN driver with [M] to ensure that it will be initialised as a loadable kernel module. 
 
 A complete description of the WLAN setup for STM32MP15x lines may be found at 
 
