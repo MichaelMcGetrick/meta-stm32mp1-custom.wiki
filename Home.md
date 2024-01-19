@@ -168,5 +168,5 @@ TBD
 3. <a id="3" href="https://wiki.st.com/stm32mpu/wiki/WLAN_overview">https://wiki.st.com/stm32mpu/wiki/WLAN_overview</a> <br>
 4. <a id="4" href="https://wiki.st.com/stm32mpu/wiki/How_to_setup_a_WLAN_connection">https://wiki.st.com/stm32mpu/wiki/How_to_setup_a_WLAN_connection</a>
 5. <a id="5" href="https://www.st.com/resource/en/user_manual/um2637-discovery-kits-with-increasedfrequency-800-mhz-stm32mp157-mpus-stmicroelectronics.pdf">Stm3mp157f-dk2 User Manual</a> <br> 
-6. <a id="6" href="https://www.st.com/resource/en/datasheet/stm32mp157c.pdf">https://www.st.com/resource/en/datasheet/stm32mp157c.pdf</a> <br>
+6. <a id="6" href="https://www.st.com/resource/en/reference_manual/dm00327659.pdf">https://www.st.com/resource/en/reference_manual/dm00327659.pdf</a> <br>
 7. <a id="7" href="https://www.alldatasheet.com/datasheet-pdf/pdf/112132/DALLAS/DS3231.html">https://www.alldatasheet.com/datasheet-pdf/pdf/112132/DALLAS/DS3231.html</a> <br>
