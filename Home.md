@@ -141,7 +141,7 @@ i2c5_pins_a: i2c5-0 {
 <br>
 
 ```dts
-&i2c5 { 
+i2c5_pins_a: i2c5-0 { 
 	pinctrl-names = "default", "sleep"; 
 	pinctrl-0 = <&i2c5_pins_a>; 
 	pinctrl-1 = <&i2c5_sleep_pins_a>;
