@@ -97,8 +97,8 @@ Using the configuration information found in Table 24 (Section 6.16.3) of the us
 <br>
 | Connector| Arduino Pin  | STM32 Pin  | DS3231 Pin  |
 |:--------:|:------------:|:----------:|:-----------:|
-| CN16     | 4            |            |VCC          | 
-| CN16     | 6            |            |GND          |
+| CN16     | 4            |-           |VCC          | 
+| CN16     | 6            |-           |GND          |
 | CN13     | 9            |PA12        |SDA          |
 | CN13     | 10           |PA11        |SCL          |
 <br>
