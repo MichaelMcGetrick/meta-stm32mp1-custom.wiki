@@ -113,15 +113,17 @@ Figure 4.1 shows the connections from the STM32MP157F-DK2 board to the breadboar
 <br>
 The I2C5 bus is not enabled by default and it needs to be ensured that the required pins are configured as I2C5 pins. The device tree is modified by adding the following to the board-specific stm32mp157f-dk2.dts file :
 <br>  
-&i2c5 { <br>
-	pinctrl-names = "default", "sleep"; <br>
-	pinctrl-0 = <&i2c5_pins_a>; <br>
-	pinctrl-1 = <&i2c5_sleep_pins_a>;<br>
-	i2c-scl-rising-time-ns = <185>;<br>
-	i2c-scl-falling-time-ns = <20>;<br>
-	clock-frequency = <100000>;<br>
-	status = "okay";<br>
-};<br>
+```dts
+&i2c5 { 
+	pinctrl-names = "default", "sleep"; 
+	pinctrl-0 = <&i2c5_pins_a>; 
+	pinctrl-1 = <&i2c5_sleep_pins_a>;
+	i2c-scl-rising-time-ns = <185>;
+	i2c-scl-falling-time-ns = <20>;
+	clock-frequency = <100000>;
+	status = "okay";
+};
+```
 <br>
 The bus is enabled by setting the status attribute to "okay". Applying the correct pin muxing is performed by applying the correct pinctrl properties for normal and sleep modes. For example, we see from stm32mp15-pinctrl.dtsi that <&i2c5_pins_a> is defined by: 
 <br>
