@@ -128,16 +128,6 @@ The I2C5 bus is not enabled by default and it needs to be ensured that the requi
 <br>
 The bus is enabled by setting the status attribute to "okay". Applying the correct pin muxing is performed by applying the correct pinctrl properties for normal and sleep modes. For example, we see from stm32mp15-pinctrl.dtsi that <&i2c5_pins_a> is defined by: 
 <br>
-```dts
-i2c5_pins_a: i2c5-0 {
-		pins {
-			bias-disable;
-			drive-open-drain;
-			slew-rate = <0>;
-		};
-	};
-```
-
 <br>
 
 ```dts
@@ -146,8 +136,8 @@ i2c5_pins_a: i2c5-0 {
 			bias-disable;
 			drive-open-drain;
 			slew-rate = <0>;
-		} 
-		status = "okay";
+		}
+		
 };
 ```
 **4.2: Running the I2C Tool i2cdetect**
