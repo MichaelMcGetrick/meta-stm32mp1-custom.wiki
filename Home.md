@@ -91,7 +91,7 @@ Similarly, a recipe to install wpa_supplicant and configure the Wifi to start au
 <br>
 <br>
 #### **4.1 PIN configuration and modifying the Device Tree**
-The general features of the STM32MP157F-DK2 discovery board may be inspected in the ST user manual for this line of devices <a href="#5">[5]</a>. Section 6 of this manual provides an overview of the hardware layout. There are some expansion connection options - a 40 PIN GPIO Raspberry Pi compatible connector (CN2) and Arduino-compatible expansion connectors (CN13,CN14,CN16,CN17). As can be gleaned from the STM32MP1 datsheet, there are six available I2C buses <a href="#6">[6]</a>. Both the GPIO expansion connector and the Arduino connectors provide connection to I2C5. Since, the Arduino connectors are more easily accessible than the GPIO connector on this board, the Arduino connectors have been chosen for connection purposes. 
+The general features of the STM32MP157F-DK2 discovery board may be inspected in the STM32MP157 user manual for this line of devices <a href="#5">[5]</a>. Section 6 of this manual provides an overview of the hardware layout. There are some expansion connection options - a 40 PIN GPIO Raspberry Pi compatible connector (CN2) and Arduino-compatible expansion connectors (CN13, CN14, CN16, CN17). As can be gleaned from the STM32MP157 datasheet, there are six available I2C buses <a href="#6">[6]</a>. Both the GPIO expansion connector and the Arduino connectors provide connection to I2C5. Since the Arduino connectors are more easily accessible than the GPIO connector on this board, the Arduino connectors have been chosen for connection purposes. 
 <br>
 <br>
 
