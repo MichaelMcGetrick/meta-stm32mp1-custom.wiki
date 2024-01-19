@@ -150,7 +150,8 @@ TBD
 <a id="2" href="https://www.st.com/en/development-tools/stm32cubeprog.html">2. https://www.st.com/en/development-tools/stm32cubeprog.html</a> <br>
 <a id="3" href="https://wiki.st.com/stm32mpu/wiki/WLAN_overview">3. https://wiki.st.com/stm32mpu/wiki/WLAN_overview</a> <br>
 <a id="4" href="https://wiki.st.com/stm32mpu/wiki/How_to_setup_a_WLAN_connection">4. https://wiki.st.com/stm32mpu/wiki/How_to_setup_a_WLAN_connection</a>
-<a id="5" href="https://www.st.com/resource/en/user_manual/um2637-discovery-kits-with-increasedfrequency-800-mhz-stm32mp157-mpus-stmicroelectronics.pdf
+<br>
+<a id="5" href="https://www.st.com/resource/en/user_manual/um2637-discovery-kits-with-increasedfrequency-800-mhz-stm32mp157-mpus-stmicroelectronics.pdf 
 ">5. STM32MMP157F-DK2 User Manual</a> <br>
 <a id="6" href="https://www.st.com/resource/en/datasheet/stm32mp157c.pdf">6. https://www.st.com/resource/en/datasheet/stm32mp157c.pdf</a> <br>
 <a id="7" href="https://www.alldatasheet.com/datasheet-pdf/pdf/112132/DALLAS/DS3231.html">7. https://www.alldatasheet.com/datasheet-pdf/pdf/112132/DALLAS/DS3231.html</a> <br>
