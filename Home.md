@@ -6,7 +6,7 @@
 
 <p align="center">
    <img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/stm32mp157.png" width=60% height=60%>
-**STM32MP157F-DK2 Board** 
+    <h4>STM32MP157F-DK2 Board</h4> 
 </p>
 
 
