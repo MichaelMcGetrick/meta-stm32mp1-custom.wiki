@@ -21,7 +21,7 @@ The STM32MP157f-dk2 board has an on board Wifi chip. The associated device tree 
 &sdmmc2 {<br>
 	... <br>
 	status = "okay";<br>
-<br>
+        ... <br>
 	brcmf: bcrmf@1 {<br>
 		reg = <1>;<br>
 		compatible = "brcm,bcm4329-fmac";<br>
@@ -124,16 +124,16 @@ The I2C5 bus is not enabled by default and it needs to be ensured that the requi
 };<br>
 <br>
 The bus is enabled by setting the status attribute to "okay". Applying the correct pin muxing is performed by applying the correct pinctrl properties for normal and sleep modes. For example, we see from stm32mp15-pinctrl.dtsi that <&i2c5_pins_a> is defined by: 
-/
-i2c5_pins_a: i2c5-0 {
-		pins {
-			pinmux = <STM32_PINMUX('A', 11, AF4)>, /* I2C5_SCL */
-				 <STM32_PINMUX('A', 12, AF4)>; /* I2C5_SDA */
-			bias-disable;
-			drive-open-drain;
-			slew-rate = <0>;
-		};
-	};
+<br>
+i2c5_pins_a: i2c5-0 {<br>
+		pins {<br>
+			pinmux = <STM32_PINMUX('A', 11, AF4)>, /* I2C5_SCL */<br>
+				 <STM32_PINMUX('A', 12, AF4)>; /* I2C5_SDA */<br>
+			bias-disable;<br>
+			drive-open-drain;<br>
+			slew-rate = <0>;<br>
+		};<br>
+	};<br>
 
 
 
