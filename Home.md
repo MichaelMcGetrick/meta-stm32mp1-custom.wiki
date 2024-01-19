@@ -86,7 +86,7 @@ Similarly, a recipe to install wpa_supplicant and configure the Wifi to start au
 
 
 ## **4. Setting up an I2C Application**
-The STM32MP1 offers 6 I2C controller buses. On the discovery board, some of the alternate function pins can be configured for I2C which can be routed to either a breaker Raspberry Pi pin header or an Arduino pin header [3]. 
+The general features of the STM32MP157F-DK2 discovery board may be inspected in the ST user manual for this line of devices <a href="#5">[5]</a>. Section 6 of this manual provides an overview of the hardware layout. There are some expansion connection options - a 40 PIN GPIO Raspberry Pi compatible connector (CN2) and Arduino-compatible expansion connectors (CN13,CN14,CN16,CN17). As can be gleaned from the STM32MP1 datsheet, there are six available I2C buses <a href="#6">[6]</a>. Both the GPIO expansion connector and the Arduino connectors provide connection to I2C5. Since, the Arduino connectors are more easily accessible than the GPIO connector on this board, the Arduino connectors have been chosen to connect to a DS3231 RTC module <a href="#7">[7]</a>      
 <br>
 <br>
 **4.1: PIN Configuration and adding to the Device Tree**
