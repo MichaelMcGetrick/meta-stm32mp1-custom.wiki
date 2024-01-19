@@ -138,8 +138,19 @@ i2c5_pins_a: i2c5-0 {
 		};
 	};
 ```
+<br>
 
-
+```dts
+&i2c5 { 
+	pinctrl-names = "default", "sleep"; 
+	pinctrl-0 = <&i2c5_pins_a>; 
+	pinctrl-1 = <&i2c5_sleep_pins_a>;
+	i2c-scl-rising-time-ns = <185>;
+	i2c-scl-falling-time-ns = <20>;
+	clock-frequency = <100000>;
+	status = "okay";
+};
+```
 **4.2: Running the I2C Tool i2cdetect**
 <br>
 During development activity it is useful to check that the I2C bus is functioning properly. The Linux I2C tools are useful for this.
