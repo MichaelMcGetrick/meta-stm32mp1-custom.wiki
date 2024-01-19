@@ -17,8 +17,7 @@
 An important consideration for modern Internet of Things (IOT) embedded systems is to provide support for WiFi connectivity.
 The STM32MP157f-dk2 board has an on board Wifi chip. The associated device tree node is indicated below: <br>
 <br>
-/* Wifi *<br>
-/
+/* Wifi */<br>
 &sdmmc2 {
 	
 	...
