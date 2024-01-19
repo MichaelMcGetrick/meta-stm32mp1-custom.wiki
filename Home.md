@@ -95,14 +95,12 @@ The general features of the STM32MP157F-DK2 discovery board may be inspected in 
 <br>
 Using the configuration information found in Table 24 (Section 6.16.3) of the user manual, the following pin connections have been implemented:
 <br>
-<p align="center">
 | Sensor Signal | Connector| Arduino Pin  | STM32 Pin  | DS3231 Pin  |
 |:-------------:|:--------:|:------------:|:----------:|:-----------:|
 | VIN           | CN16     | 4            |            |VCC          | 
 | GND           | CN16     | 6            |            |GND          |
 | SDA           | CN13     | 9            |PA12        |SDA          |
 | SCL           | CN13     | 10           |PA11        |SCL          |
-</p>
 <br>
 <br>
 
