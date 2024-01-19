@@ -141,14 +141,13 @@ i2c5_pins_a: i2c5-0 {
 <br>
 
 ```dts
-i2c5_pins_a: i2c5-0 { 
-	pinctrl-names = "default", "sleep"; 
-	pinctrl-0 = <&i2c5_pins_a>; 
-	pinctrl-1 = <&i2c5_sleep_pins_a>;
-	i2c-scl-rising-time-ns = <185>;
-	i2c-scl-falling-time-ns = <20>;
-	clock-frequency = <100000>;
-	status = "okay";
+i2c5_pins_a: i2c5-0 {
+               pins {
+			bias-disable;
+			drive-open-drain;
+			slew-rate = <0>;
+		} 
+		status = "okay";
 };
 ```
 **4.2: Running the I2C Tool i2cdetect**
