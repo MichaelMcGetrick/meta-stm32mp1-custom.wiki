@@ -119,7 +119,7 @@ Figure 4.1 shows the connections from the STM32MP157F-DK2 board to the breadboar
 **4.2: Running the I2C Tool i2cdetect**
 <br>
 During development activity it is useful to check that the I2C bus is functioning properly. The Linux I2C tools are useful for this.
-The local.conf file in build-mp1/conf provides <br>
+The local.conf file in the build-mp1/conf directory provides <br>
 <br>
 IMAGE_INSTALL:append = " i2c-tools" <br>
 <br>
