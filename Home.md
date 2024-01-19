@@ -51,7 +51,7 @@ We can configure the Wifi device driver in the Linux Menuconfig utility by runni
 <br>
 Figure 3.1 shows the Menuconfig utility. One must navigate to Device Drivers -> Network device support -> Wireless LAN -> Broadcom devices and configure the Broadcom FullMAC WLAN driver with [M] to ensure that it will be initialised as a loadable kernel module. 
 
-A complete description of WLAN kernel configuration for STM32MP13x and STM32MP15x lines may be found at <a href="#1">[1]</a>.
+A complete description of WLAN kernel configuration for STM32MP13x and STM32MP15x lines may be found at <a href="#3">[3]</a>.
 
 <br>
 <br>
@@ -75,7 +75,7 @@ providing the relevant values for SSID and PASSWORD. The placeholder network pla
 <br>
 <br>
 <a id="systemd"><h4>3.4 Systemd and automatic configuration for Wifi at startup</h4></a>
-The preferred system initialisation process for the STM32mp13x and STM32mp15x board lines is systemd <a href="#2">[2]</a>. Systemd incorporates networkd which has an inbuilt DHCP client. <br>
+The preferred system initialisation process for the STM32mp13x and STM32mp15x board lines is systemd <a href="#4">[4]</a>. Systemd incorporates networkd which has an inbuilt DHCP client. <br>
 Accordingly, the entry <br>
 INIT_MANAGER = "systemd" <br>
 may be found in directory build-mp1/conf/local.conf. <br>
@@ -146,6 +146,7 @@ The application spiapp is currently a simple placeholder for a spi-based real ti
 TBD
 
 ### **References**
-<a id="1" href="https://wiki.st.com/stm32mpu/wiki/WLAN_overview">1. https://wiki.st.com/stm32mpu/wiki/WLAN_overview</a> <br>
-<a id="2" href="https://wiki.st.com/stm32mpu/wiki/How_to_setup_a_WLAN_connection">2. https://wiki.st.com/stm32mpu/wiki/How_to_setup_a_WLAN_connection</a>
-.
+<a id="1" href="https://www.st.com/en/microcontrollers-microprocessors/stm32mp157f.html">1. https://www.st.com/en/microcontrollers-microprocessors/stm32mp157f.html</a> <br>
+<a id="2" href="https://www.st.com/en/development-tools/stm32cubeprog.html">2. https://www.st.com/en/development-tools/stm32cubeprog.html</a> <br>
+<a id="3" href="https://wiki.st.com/stm32mpu/wiki/WLAN_overview">3. https://wiki.st.com/stm32mpu/wiki/WLAN_overview</a> <br>
+<a id="4" href="https://wiki.st.com/stm32mpu/wiki/How_to_setup_a_WLAN_connection">4. https://wiki.st.com/stm32mpu/wiki/How_to_setup_a_WLAN_connection</a>
