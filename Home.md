@@ -99,8 +99,12 @@ Using the configuration information found in Table 24 (Section 6.16.3) of the us
 |:-------------:|:-------------:|:------------:|:----------:|:-----------:|
 | VIN           | CN16          | 4            |            |             | 
 | GND           | CN16          | 6            |            |             |
-| SDA           | CN13          | 9            |            |             |
-| SCL           | CN13          | 10           |            |             |
+| SDA           | CN13          | 9            |PA12        |             |
+| SCL           | CN13          | 10           |PA11        |             |
+
+<br>
+<br>
+
 
 
 <img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/ds3231_on.jpg" width=73% height=73%>
