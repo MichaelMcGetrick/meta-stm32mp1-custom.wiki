@@ -18,18 +18,20 @@ An important consideration for modern Internet of Things (IOT) embedded systems 
 The STM32MP157f-dk2 board has an on board Wifi chip. The associated device tree node is indicated below: <br>
 <br>
 /* Wifi */<br>
-&sdmmc2 {<br>
-	... <br>
-	status = "okay";<br>
-        ... <br>
-	brcmf: bcrmf@1 {<br>
-		reg = <1>;<br>
-		compatible = "brcm,bcm4329-fmac";<br>
-		interrupt-parent = <&gpiod>;<br>
-		interrupts = <0 IRQ_TYPE_LEVEL_HIGH>; /* WL_HOST_WAKE */<br>
-		interrupt-names = "host-wake";<br>
-	};<br>
-};<br>
+```dts
+&sdmmc2 {
+	...
+	status = "okay";
+        ... 
+	brcmf: bcrmf@1 {
+		reg = <1>;
+		compatible = "brcm,bcm4329-fmac";
+		interrupt-parent = <&gpiod>;
+		interrupts = <0 IRQ_TYPE_LEVEL_HIGH>; /* WL_HOST_WAKE */
+		interrupt-names = "host-wake";
+	};
+};
+```
 
 #### **3.1  Configuring the Linux Kernel**
 It is seen that the bcrmf device interfaces with the host via SDIO and the SDMMC2 controller. 
