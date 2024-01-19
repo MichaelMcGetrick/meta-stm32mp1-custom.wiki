@@ -133,8 +133,8 @@ The bus is enabled by setting the status attribute to "okay". Applying the corre
 			drive-open-drain;
 			slew-rate = <0>;
 		};
-	};```
-
+	};
+```
 
 
 **4.2: Running the I2C Tool i2cdetect**
