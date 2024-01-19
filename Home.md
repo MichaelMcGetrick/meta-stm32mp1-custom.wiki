@@ -2,9 +2,6 @@
 
 ## **1. Overview**
 <br>
-<br>
-
-  <img src="http://some_place.com/image.png" />
 
 
 <p align="center">
