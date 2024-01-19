@@ -133,6 +133,8 @@ The bus is enabled by setting the status attribute to "okay". Applying the corre
 ```dts
 i2c5_pins_a: i2c5-0 {
                pins {
+                        pinmux = <STM32_PINMUX('A', 11, AF4)>, /* I2C5_SCL */
+				 <STM32_PINMUX('A', 12, AF4)>; /* I2C5_SDA */
 			bias-disable;
 			drive-open-drain;
 			slew-rate = <0>;
