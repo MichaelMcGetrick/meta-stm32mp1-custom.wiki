@@ -1,6 +1,12 @@
 #  Developing a Custom Embedded Linux Image with Yocto for the STM32MP157F-DK2 Board
 
 ## **1. Overview**
+<br>
+<br>
+<img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/stm32mp157.png" width=75% height=75%>
+
+<!--- **Figure 3.1: Setting up the Broadcom FullMAC WLAN driver in Linux Menuconfig** --->
+
 
 
 ## **2. Flashing the SD Card**
