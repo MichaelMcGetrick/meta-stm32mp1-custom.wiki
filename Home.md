@@ -5,7 +5,7 @@
 
 
 <p align="center">
-   <img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/stm32mp157.png" width=70% height=70%>
+   <img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/stm32mp157.png" width=65% height=65%>
 </p>
 <!--- **Figure 3.1: Setting up the Broadcom FullMAC WLAN driver in Linux Menuconfig** --->
 
@@ -157,7 +157,7 @@ in order to bake these tools into the Linux image. Figure 4.2 shows the output o
 <b>Figure 4.2: Output of i2cdetect Tool showing the i2c addesses for the DS3231 Module</b>
 <br>
 <br>
-The relevant I2C bus can be found by running <b>i2cdetect -l</b>, which will list all of the I2c buses available. It is seen that i2c-1 is related to the host I2C controller at memory location 0x40015000 (as indicated by the STM32MP157x datasheet [ref]. <br>
+The relevant I2C bus can be found by running <b>i2cdetect -l</b>, which will list all of the I2c buses available. It is seen that i2c-1 is related to the host I2C controller at memory location 0x40015000 which is our required I2C5 bus. <br>
 Running <b>i2cdetect -y 1</b> for this bus shows the i2c addresses of peripherals on this bus. The addresses given are 0x57 and 0x68 which are the addresses for the EEPROM and RTC locations respectively on the DS3231 module [datasheet ref here].  
 <br>
 <br>
