@@ -5,9 +5,10 @@
 
 
 <p align="center">
-   <img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/stm32mp157.png" width=65% height=65%>
+   <img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/stm32mp157.png" width=60% height=60%>
+**STM32MP157F-DK2 Board** 
 </p>
-<!--- **Figure 3.1: Setting up the Broadcom FullMAC WLAN driver in Linux Menuconfig** --->
+
 
 
 
