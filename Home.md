@@ -5,7 +5,7 @@
 
 
 <p align="center">
-   <img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/stm32mp157.png" width=60% height=60%>     
+   <img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/stm32mp157.png" width=50% height=50%>     
 </p>
 
 
