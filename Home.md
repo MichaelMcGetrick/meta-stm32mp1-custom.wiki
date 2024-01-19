@@ -146,7 +146,7 @@ The application spiapp is currently a simple placeholder for a spi-based real ti
 TBD
 
 ### **References**
-<a id="1" href="https://www.st.com/en/microcontrollers-microprocessors/stm32mp157f.html" target="_blank">1. https://www.st.com/en/microcontrollers-microprocessors/stm32mp157f.html</a> <br>
+<a id="1" href="https://www.st.com/en/microcontrollers-microprocessors/stm32mp157f.html"  rel="noopener" target="_blank">1. https://www.st.com/en/microcontrollers-microprocessors/stm32mp157f.html</a> <br>
 <a id="2" href="https://www.st.com/en/development-tools/stm32cubeprog.html">2. https://www.st.com/en/development-tools/stm32cubeprog.html</a> <br>
 <a id="3" href="https://wiki.st.com/stm32mpu/wiki/WLAN_overview">3. https://wiki.st.com/stm32mpu/wiki/WLAN_overview</a> <br>
 <a id="4" href="https://wiki.st.com/stm32mpu/wiki/How_to_setup_a_WLAN_connection">4. https://wiki.st.com/stm32mpu/wiki/How_to_setup_a_WLAN_connection</a>
