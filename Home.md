@@ -22,18 +22,19 @@ After the Linux image for the STM32157F-DK2 has been successfully built, it must
 
 The correct FlashLayout file must be selected - in this case "FlashLayout_sdcard_stm32mp157f-dk2-optee.tsv". It must also be ensured that the on-board boot switches are set to the OFF position. The Programmer flashes sequentially each of the partitions required. The STM32MP157-DK2 board has the following partitions :
 
-| Partition   | Comments                |
-|:-----------:|:-----------------------:|
-| fsbl1        | 4                      | 
-| fsbl2       | 6                       |
-| metadata1   | 9                       |
-| metadata2   | 10                      |
-| fip-a       | 10                      |
-| fip-b       | 10                      |
-| u-boot-env  | 10                      |
-| bootfs      | 10                      |
-| rootfs      | 10                      |
-| userfs      | 10                      |
+| Partition   | Comments                                                     |
+|:-----------:|:------------------------------------------------------------:|
+| fsbl1       | First stage boot loader (Arm Trusted Firmware (TF-A)))       |
+| fsbl2       | Copy of fsbl1                                                |
+| metadata1   | 9                                                            |
+| metadata2   | 10                                                           |
+| fip-a       | 10                                                           |
+| fip-b       | 10                                                           |
+| u-boot-env  | U-boot environment                                           |
+| bootfs      | Linux kernel device tree / U-boot image                      |
+| vendorfs    | Third party proprietry binaries                              |
+| rootfs      | Linux root file system                                       |
+| userfs      | User file system                                             |
 
 More details of the flash mapping may be found at <a href="#9">[9]</a>. 
 
