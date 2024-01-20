@@ -101,6 +101,7 @@ Using the configuration information found in Table 24 (Section 6.16.3) of the us
 | CN16     | 6            |-           |GND          |
 | CN13     | 9            |PA12        |SDA          |
 | CN13     | 10           |PA11        |SCL          |
+
 Figure 4.1 shows the connections from the STM32MP157F-DK2 board to the breadboard-based DS3231 module.
 <br>
 <br>
