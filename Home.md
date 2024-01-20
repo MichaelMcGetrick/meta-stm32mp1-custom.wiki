@@ -19,8 +19,9 @@
 
 <b>Figure 2.1: Flashing the STM32MP157F-DK2 Board with STM32CubeProgrammer</b>
 <br>
-
-
+<br>
+<br>
+<br>
 
 ## **3. Wifi Connectivity**
 An important consideration for modern Internet of Things (IOT) embedded systems is to provide support for WiFi connectivity.
