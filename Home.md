@@ -35,10 +35,9 @@ The STM32MP157f-dk2 board has an on board Wifi chip. The associated device tree 
 It is seen that the bcrmf device interfaces with the host via SDIO and the SDMMC2 controller. 
 The Murata Wifi chip runs in FullMAC mode, so the Broadcom device driver must also offload firmware to the WiFI chip.
 We can configure the Wifi device driver in the Linux Menuconfig utility by running 
-
-<b>bitbake -c menuconfig virtual/kernel</b>
-<br>
-
+```bitbake
+bitbake -c menuconfig virtual/kernel
+```
 <!--- [[https://github.com/MichaelMcGetrick/wiki_images/blob/master/menuconfig1.png]] --->
 <br>
 <img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/menuconfig1.png" width=75% height=75%>
