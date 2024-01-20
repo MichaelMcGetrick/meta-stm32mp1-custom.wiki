@@ -160,7 +160,8 @@ Since the patch file has been generated out of the normal git version control th
 ```
 A custom kernel recipe append file to apply the patch is created under the custom layer and can be seen at <br>https://github.com/MichaelMcGetrick/meta-stm32mp1-custom/blob/master/recipes-kernel/linux/linux-stm32mp_%25.bbappend . 
 <br>
-The contents of the patch file may be seen here:
+The contents of the patch file may be seen here: <br>
+https://github.com/MichaelMcGetrick/meta-stm32mp1-custom/blob/master/recipes-kernel/linux/stm32mp1/0001-add-i2c5-userspace-dts.patch
 
   
 
