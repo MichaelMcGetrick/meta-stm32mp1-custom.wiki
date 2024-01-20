@@ -173,9 +173,9 @@ Figure 4.3. shows the output of running the simple application <b>gettime</b>. T
 The instruction to bake the aplication into the Linux image is found at meta-strm32mp1/recipes-core/images/custom-image.bb
 <br>
 <br>
+```bitbake
 IMAGE_INSTALL += "gettime spiapp"
-<br>
-<br>
+```
 The application spiapp is currently a simple placeholder for a spi-based real time data retrieval and display on the STM32MP157F-DK2 display unit. 
  <br>
  
