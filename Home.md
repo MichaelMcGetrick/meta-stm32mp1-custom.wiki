@@ -143,7 +143,7 @@ i2c5_pins_a: i2c5-0 {
 We see that pin PA11 is muxed for alternate function 4 (I2C5 SCL line) and PA12 is muxed for alternate function 4 (I2C5 SDA line). The memory address location for I2C5 is 0x40015000 which can found in the board datasheet, Section 2.5.2, Table 9 <a href="#6">[6]</a>.
 <br>
 <br>
-To apply the modifcation to the device tree code, a suitable patch is applied in accordance with the Yocto project guidelines <a href="#8">[8]</a>. In order to do this, a copy of the current build device tree is made and the original saved under a different name:
+To apply the modifcation to the device tree code, a suitable patch is applied in accordance with the Yocto project guidelines <a href="#8">[8]</a>. In order to do this, a copy of the current build device tree is made and the original saved under a different name. From the build directory:
 ```com
 cp tmp/work-shared/stm32mp1/kernel-source/arch/arm/boot/dts/stm32mp157f-dk2.dts ~/Documents
 cd ~/Documents
