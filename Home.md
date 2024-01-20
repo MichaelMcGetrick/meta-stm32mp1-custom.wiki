@@ -87,7 +87,7 @@ Similarly, a recipe to install wpa_supplicant and configure the Wifi to start au
  The DS3231 Real Time Clock (RTC) module is an I2C peripheral that provides Date/Time and temperature data <a href="#7">[7]</a>. Additionally, there is an EEPROM on board that can also be accessed via an I2C bus. The sections below describe how an I2C application may be set up to communicate  with this peripheral.
 <br>
 <br>
-#### **4.1 PIN configuration and modifying the Device Tree**
+#### **4.1 Pin configuration and modifying the Device Tree**
 The general features of the STM32MP157F-DK2 discovery board may be inspected in the STM32MP157 user manual for this line of devices <a href="#5">[5]</a>. Section 6 of this manual provides an overview of the hardware layout. There are some expansion connection options - a 40 PIN GPIO Raspberry Pi compatible connector (CN2) and Arduino-compatible expansion connectors (CN13, CN14, CN16, CN17). As can be gleaned from the STM32MP157 datasheet, there are six available I2C buses <a href="#6">[6]</a>. Both the GPIO expansion connector and the Arduino connectors provide connection to I2C5. Since the Arduino connectors are more easily accessible than the GPIO connector on this board, the Arduino connectors have been chosen for connection purposes. 
 <br>
 Using the configuration information found in Table 24 (Section 6.16.3) of the user manual, the following pin connections have been implemented:
@@ -142,7 +142,7 @@ We see that pin PA11 is muxed for alternate function 4 (I2C5 SCL line) and PA12 
 <br>
 <br>
 <br>
-**4.2: Running the I2C Tool i2cdetect**
+**4.2 Running the I2C Tool i2cdetect**
 <br>
 During development activity it is useful to check that the I2C bus is functioning properly. The Linux I2C tools are useful for this.
 The local.conf file in the build-mp1/conf directory provides <br>
@@ -162,7 +162,7 @@ Running <b>i2cdetect -y 1</b> for this bus shows the i2c addresses of peripheral
 <br>
 <br>
 
-**4.3: Running an I2C Application**
+**4.3 Running an I2C Application**
 <br>
 Figure 4.3. shows the output of running the simple application <b>gettime</b>. The program reads registers at the RTC I2C address (0x68) every five seconds. The RTC facility also has a temperature sensor. The register associated with this sensor is read in addition to the date/time information. The recipe to install this application may be found in <a href="https://github.com/MichaelMcGetrick/meta-stm32mp1-custom/blob/master/recipes-apps/mytime/gettime_0.1.bb">gettime_0.1.bb</a>. 
 <br>
