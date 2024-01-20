@@ -126,7 +126,7 @@ The I2C5 bus is not enabled by default and it needs to be ensured that the requi
 };
 ```
 <br>
-The bus is enabled by setting the status attribute to "okay". Applying the correct pin muxing is performed by applying the correct pinctrl properties for normal and sleep modes. For example, we see from stm32mp15-pinctrl.dtsi that <&i2c5_pins_a> is defined by: 
+The bus is enabled by setting the status attribute to "okay". Applying the correct pin muxing is performed by applying the correct pinctrl properties for default and sleep modes. For example, we see from stm32mp15-pinctrl.dtsi that <&i2c5_pins_a> is defined by: 
 
 ```dts
 i2c5_pins_a: i2c5-0 {
