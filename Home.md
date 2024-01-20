@@ -57,10 +57,10 @@ A complete description of WLAN kernel configuration for STM32MP13x and STM32MP15
 To ensure that Wifi is enabled on the target, and that the correct Wifi firmware is installed, the following entries may be found in the custom_image.bb file located at meta-stm32-custom/recipes-core/images: 
 <br>
 ```bitbake
-DISTRO_FEATURES:append = " wifi" <br>
-IMAGE_INSTALL:append = " linux-firmware-bluetooth-bcm4343" <br>
-IMAGE_INSTALL:append = " linux-firmware-bcm43430" <br>
-KERNEL_MODULE_AUTOLOAD +=  "brcmfmac" <br>
+DISTRO_FEATURES:append = " wifi" 
+IMAGE_INSTALL:append = " linux-firmware-bluetooth-bcm4343" 
+IMAGE_INSTALL:append = " linux-firmware-bcm43430" 
+KERNEL_MODULE_AUTOLOAD +=  "brcmfmac" 
 ```
 
 The Murata module also incorporates Bluetooth in the chipset, so the appropriate firmware must also be installed for this. In the target, the firmware files are placed in /lib/firmware/brcm. <br>
