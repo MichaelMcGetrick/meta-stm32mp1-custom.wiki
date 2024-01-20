@@ -196,5 +196,7 @@ TBD
 5. <a id="5" href="https://www.st.com/resource/en/user_manual/um2637-discovery-kits-with-increasedfrequency-800-mhz-stm32mp157-mpus-stmicroelectronics.pdf">Stm3mp157f-dk2 User Manual</a> <br> 
 6. <a id="6" href="https://www.st.com/resource/en/reference_manual/dm00327659.pdf">https://www.st.com/resource/en/reference_manual/dm00327659.pdf</a> <br>
 7. <a id="7" href="https://www.alldatasheet.com/datasheet-pdf/pdf/112132/DALLAS/DS3231.html">https://www.alldatasheet.com/datasheet-pdf/pdf/112132/DALLAS/DS3231.html</a> <br>
-8. <a id="8" href="">https://www.alldatasheet.com/datasheet-pdf/pdf/112132/DALLAS/DS3231.html</a> <br>
+8. <a id="8" href="https://docs.yoctoproject.org/kernel-dev/common.html#applying-patches"></a> <br>
+
+
 
