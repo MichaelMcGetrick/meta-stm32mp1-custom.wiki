@@ -157,7 +157,9 @@ Since the patch file has been generated out of the normal git version control th
 --- a/arch/arm/boot/dts/stm32mp157f-dk2.dts
 +++ b/arch/arm/boot/dts/stm32mp157f-dk2.dts
 ```
-A custom kernel recipe append file to apply the patch is created under the custom layer and can be seen at https://github.com/MichaelMcGetrick/meta-stm32mp1-custom/blob/master/recipes-kernel/linux/linux-stm32mp_%25.bbappend . The contents of the patch file may be seen here:  
+A custom kernel recipe append file to apply the patch is created under the custom layer and can be seen at <br>https://github.com/MichaelMcGetrick/meta-stm32mp1-custom/blob/master/recipes-kernel/linux/linux-stm32mp_%25.bbappend . 
+The contents of the patch file may be seen here:
+  
 
 <br>
 
