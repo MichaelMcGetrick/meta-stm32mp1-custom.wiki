@@ -170,10 +170,10 @@ Running <b>i2cdetect -y 1</b> for this bus shows the i2c addresses of peripheral
 <br>
 Figure 4.3. shows the output of running the simple application <b>gettime</b>. The program reads registers at the RTC I2C address (0x68) every five seconds. The RTC facility also has a temperature sensor. The register associated with this sensor is read in addition to the date/time information. The recipe to install this application may be found in <a href="https://github.com/MichaelMcGetrick/meta-stm32mp1-custom/blob/master/recipes-apps/mytime/gettime_0.1.bb">gettime_0.1.bb</a>. 
 <br>
-The instruction to bake the aplication into the Linux image is found at meta-strm32mp1/recipes-core/images/custom-image.bb
+The instruction to bake the application into the Linux image is found at meta-strm32mp1/recipes-core/images/custom-image.bb
 
 ```bitbake
-IMAGE_INSTALL += " i2c-tools" 
+IMAGE_INSTALL += "gettime spiapp" 
 ```
 <br>
 The application spiapp is currently a simple placeholder for a spi-based real time data retrieval and display on the STM32MP157F-DK2 display unit. 
