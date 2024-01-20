@@ -68,7 +68,7 @@ The Murata module also incorporates Bluetooth in the chipset, so the appropriate
 <a id="wpa_pw"><h4>3.3  Configuring WLAN Network Access Credentials</h4></a>
 Before building the Linux image for the STM32157f-dk2 target, the access credentials for the WiFi access point need to be set. From the meta-stm32mp1-custom folder on the development machine, run the command: <br>
 <br>
-<b>wpa_passphrase SSID PASSWORD >> recipes-connectivity/wpa-supplicant/files/wpa_supplicant-wlan0.conf</b> <br>
+<i>wpa_passphrase SSID PASSWORD >> recipes-connectivity/wpa-supplicant/files/wpa_supplicant-wlan0.conf</i> <br>
 <br>
 providing the relevant values for SSID and PASSWORD. The placeholder network placeholder code in wpa_supplicant-wlan0.conf may now be removed.
 <br>
