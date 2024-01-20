@@ -142,7 +142,8 @@ i2c5_pins_a: i2c5-0 {
 
 We see that pin PA11 is muxed for alternate function 4 (I2C5 SCL line) and PA12 is muxed for alternate function 4 (I2C5 SDA line). The memory address location for I2C5 is 0x40015000 which can found in the board datasheet, Section 2.5.2, Table 9 <a href="#6">[6]</a>.
 <br>
-To apply the modifcation to the device tree a suitable patch is applied in accordance with the Yocto project guidelines <a href="#8">[8]</a>. In order to do this, a copy of the current build device tree is made and the original saved under a different name:
+<br>
+To apply the modifcation to the device tree code, a suitable patch is applied in accordance with the Yocto project guidelines <a href="#8">[8]</a>. In order to do this, a copy of the current build device tree is made and the original saved under a different name:
 ```com
 cp tmp/work-shared/stm32mp1/kernel-source/arch/arm/boot/dts/stm32mp157f-dk2.dts ~/Documents
 cd ~/Documents
@@ -158,7 +159,9 @@ Since the patch file has been generated out of the normal git version control th
 +++ b/arch/arm/boot/dts/stm32mp157f-dk2.dts
 ```
 A custom kernel recipe append file to apply the patch is created under the custom layer and can be seen at <br>https://github.com/MichaelMcGetrick/meta-stm32mp1-custom/blob/master/recipes-kernel/linux/linux-stm32mp_%25.bbappend . 
+<br>
 The contents of the patch file may be seen here:
+
   
 
 <br>
