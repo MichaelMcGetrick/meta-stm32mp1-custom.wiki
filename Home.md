@@ -19,8 +19,24 @@ After the Linux image for the STM32157F-DK2 has been successfully built, it must
 <img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/stm32cubeprogrammer2.png" width=75% height=75%>
 
 <b>Figure 2.1: Flashing the STM32MP157F-DK2 Board with STM32CubeProgrammer</b>
-<br>
-The Programmer flashes sequentially each of the partitions required. The STM32MP157-DK2 board has the following:
+
+The correct FlashLayout file must be selected - in this case "FlashLayout_sdcard_stm32mp157f-dk2-optee.tsv". It must also be ensured that the on-board boot switches are set to the OFF position. The Programmer flashes sequentially each of the partitions required. The STM32MP157-DK2 board has the following partitions :
+
+| Partition   | Comments                |
+|:-----------:|:-----------------------:|
+| fsbl1        | 4                      | 
+| fsbl2       | 6                       |
+| metadata1   | 9                       |
+| metadata2   | 10                      |
+| fip-a       | 10                      |
+| fip-b       | 10                      |
+| u-boot-env  | 10                      |
+| bootfs      | 10                      |
+| rootfs      | 10                      |
+| userfs      | 10                      |
+
+More details of the flash mapping may be found at <a href="#9">[9]</a>. 
+
 
 <br>
 <br>
@@ -233,6 +249,6 @@ TBD
 6. <a id="6" href="https://www.st.com/resource/en/reference_manual/dm00327659.pdf">https://www.st.com/resource/en/reference_manual/dm00327659.pdf</a> <br>
 7. <a id="7" href="https://www.alldatasheet.com/datasheet-pdf/pdf/112132/DALLAS/DS3231.html">https://www.alldatasheet.com/datasheet-pdf/pdf/112132/DALLAS/DS3231.html</a> <br>
 8. <a id="8" href="https://docs.yoctoproject.org/kernel-dev/common.html#applying-patches">https://docs.yoctoproject.org/kernel-dev/common.html#applying-patches</a> <br>
-
+9. <a id="9" href="https://wiki.st.com/stm32mpu/index.php?title=STM32CubeProgrammer_flashlayout&stableid=53554">https://wiki.st.com/stm32mpu/index.php?title=STM32CubeProgrammer_flashlayout&stableid=53554</a> <br>
 
 
