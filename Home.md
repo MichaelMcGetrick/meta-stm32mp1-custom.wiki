@@ -152,12 +152,12 @@ The &i2c5 device tree node shown above is then added to the copy, and a comparis
 ```com
 git diff --no-index stm32mp157f-dk2.dts.orig stm32mp157f-dk2.dts > 0001-add-i2c5-userspace-dts.patch
 ```
-Since the patch file has been generated out of the normal git version control the following addtions need to be made:
+Since the patch file has been generated out of the normal git version control the following additions need to be made:
 ```com
 --- a/arch/arm/boot/dts/stm32mp157f-dk2.dts
 +++ b/arch/arm/boot/dts/stm32mp157f-dk2.dts
 ```
-A custom kernel recipe append file to apply the patch is created under the custom layer and can be seen at   
+A custom kernel recipe append file to apply the patch is created under the custom layer and can be seen at https://github.com/MichaelMcGetrick/meta-stm32mp1-custom/blob/master/recipes-kernel/linux/linux-stm32mp_%25.bbappend . The contents of the patch file may be seen here:  
 
 <br>
 
