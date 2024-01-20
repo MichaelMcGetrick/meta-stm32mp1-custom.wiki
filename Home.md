@@ -12,7 +12,16 @@
 
 
 ## **2. Flashing the SD Card**
-        
+<br>
+<br>
+  
+<img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/stm32cubeprogrammer2.png" width=75% height=75%>
+
+**Figure 2.1: Flashing the STM32MP157F-DK2 Board **
+
+
+
+
 ## **3. Wifi Connectivity**
 An important consideration for modern Internet of Things (IOT) embedded systems is to provide support for WiFi connectivity.
 The STM32MP157f-dk2 board has an on board Wifi chip. The associated device tree node is indicated below: 
