@@ -156,7 +156,7 @@ in order to bake these tools into the Linux image. Figure 4.2 shows the output o
 
 <img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/i2cdetect_tool.png" width=75% height=75%>
 
-<b>Figure 4.2: Output of i2cdetect Tool showing the i2c addesses for the DS3231 Module</b>
+<b>Figure 4.2: Output of i2cdetect Tool showing the i2c addresses for the DS3231 Module</b>
 <br>
 <br>
 The relevant I2C bus can be found by running <b>i2cdetect -l</b>, which will list all of the I2c buses available. It is seen that i2c-1 is related to the host I2C controller at memory location 0x40015000 which is our required I2C5 bus. <br>
