@@ -13,7 +13,6 @@
 
 ## **2. Flashing the SD Card**
 <br>
-<br>
 After the Linux image for the STM32157F-DK2 has been successfully built, it must be flashed to the SD Card. ST offers a comprehensive set of development tools for MCUs and MPUs one of which is the STM32CubeProgrammer <a href="#2">[2]</a>. Although flashing to the SD card can be performed using the Linux facility <b>dd</b>, it is recommended that the STM Programmer be used for this purpose. Figure 2.1 illustrates the use of STM32CubeProgrammer.
 <br>
 <br>   
@@ -21,6 +20,8 @@ After the Linux image for the STM32157F-DK2 has been successfully built, it must
 
 <b>Figure 2.1: Flashing the STM32MP157F-DK2 Board with STM32CubeProgrammer</b>
 <br>
+The Programmer flashes sequentially each of the partitions required. The STM32MP157-DK2 board has the following:
+
 <br>
 <br>
 <br>
