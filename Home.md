@@ -142,6 +142,8 @@ i2c5_pins_a: i2c5-0 {
 
 We see that pin PA11 is muxed for alternate function 4 (I2C5 SCL line) and PA12 is muxed for alternate function 4 (I2C5 SDA line). The memory address location for I2C5 is 0x40015000 which can found in the board datasheet, Section 2.5.2, Table 9 <a href="#6">[6]</a>.
 <br>
+To apply the modifcation to the device tree a suitable patch is applied in accordance with the Yocto project guidelines <a href="#8">[8]</a>.
+<br>
 <br>
 <br>
 #### **4.2 Running the I2C Tool i2cdetect**
