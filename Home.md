@@ -65,7 +65,7 @@ KERNEL_MODULE_AUTOLOAD +=  "brcmfmac"
 The Murata module also incorporates Bluetooth in the chipset, so the appropriate firmware must also be installed for this. In the target, the firmware files are placed in /lib/firmware/brcm. <br>
 
 <a id="wpa_pw"><h4>3.3  Configuring WLAN Network Access Credentials</h4></a>
-Before building the Linux image for the STM32157f-dk2 target, the access credentials for the WiFi access point need to be set. From the meta-stm32mp1-custom folder on the development machine, run the command:
+Before building the Linux image for the STM32157f-dk2 target, the access credentials for the WiFi access point need to be set. From the meta-stm32mp1-custom folder on the development machine, run the command:<br>
 ```bitbake
 wpa_passphrase SSID PASSWORD >> recipes-connectivity/wpa-supplicant/files/wpa_supplicant-wlan0.conf</i>
 ```
