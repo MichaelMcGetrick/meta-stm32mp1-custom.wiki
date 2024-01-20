@@ -54,7 +54,7 @@ A complete description of WLAN kernel configuration for STM32MP13x and STM32MP15
 <br>
 
 #### **3.2  Enabling Wifi and building Wifi Firmware**
-To ensure that Wifi is enabled on the target, and that the correct Wifi firmware is installed, the following entries may be found in the custom_image.bb file located at meta-stm32-custom/recipes-core/images: <br>
+To ensure that Wifi is enabled on the target, and that the correct Wifi firmware is installed, the following entries may be found in the custom_image.bb file located at meta-stm32-custom/recipes-core/images: 
 <br>
 ```bitbake
 DISTRO_FEATURES:append = " wifi" <br>
