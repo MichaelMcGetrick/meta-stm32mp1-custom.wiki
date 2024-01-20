@@ -105,6 +105,7 @@ Using the configuration information found in Table 24 (Section 6.16.3) of the us
 Figure 4.1 shows the connections from the STM32MP157F-DK2 board to the breadboard-based DS3231 module.
 <br>
 <br>
+<br>
  
 
 <img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/ds3231_on.jpg" width=73% height=73%>
