@@ -22,19 +22,19 @@ After the Linux image for the STM32157F-DK2 has been successfully built, it must
 
 The correct FlashLayout file must be selected - in this case "FlashLayout_sdcard_stm32mp157f-dk2-optee.tsv". It must also be ensured that the on-board boot switches are set to the OFF position. The Programmer flashes sequentially each of the partitions required. The STM32MP157-DK2 board has the following partitions :
 
-| Partition          | Comments                                                     |
-|-------------       |--------------------------------------------------------------|
-| <i>fsbl1</i>       | First stage boot loader (Arm Trusted Firmware (TF-A)))       |
-| <i>fsbl2</i>       | Copy of fsbl1                                                |
-| <i>metadata1</i>   | 9                                                            |
-| <i>metadata2</i>   | 10                                                           |
-| <i>fip-a</i>       | 10                                                           |
-| <i>fip-b</i>       | 10                                                           |
-| <i>u-boot-env</i>  | U-boot environment                                           |
-| <i>bootfs</i>      | Linux kernel device tree / U-boot image                      |
-| <i>vendorfs</i>    | Third party proprietry binaries                              |
-| <i>rootfs</i>      | Linux root file system                                       |
-| <i>userfs</i>      | User file system                                             |
+| Partition                    | Comments                                                     |
+|------------------------------|--------------------------------------------------------------|
+| <i>fsbl1</i>                 | First stage boot loader (Arm Trusted Firmware (TF-A)))       |
+| <i>fsbl2</i>                 | Copy of fsbl1                                                |
+| <i>metadata1</i>             | 9                                                            |
+| <i>metadata2</i>             | 10                                                           |
+| <i>fip-a</i>                 | 10                                                           |
+| <i>fip-b</i>                 | 10                                                           |
+| <i>u-boot-env</i>            | U-boot environment                                           |
+| <i>bootfs</i>                | Linux kernel device tree / U-boot image                      |
+| <i>vendorfs</i>              | Third party proprietry binaries                              |
+| <i>rootfs</i>                | Linux root file system                                       |
+| <i>userfs</i>                | User file system                                             |
 
 More details of the flash mapping may be found at <a href="#9">[9]</a>. 
 
