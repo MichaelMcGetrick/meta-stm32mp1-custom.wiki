@@ -23,7 +23,7 @@ After the Linux image for the STM32157F-DK2 has been successfully built, it must
 The correct FlashLayout file must be selected - in this case "FlashLayout_sdcard_stm32mp157f-dk2-optee.tsv". It must also be ensured that the on-board boot switches are set to the OFF position. The Programmer flashes sequentially each of the partitions required. The STM32MP157-DK2 board has the following partitions :
 
 | Partition   | Comments                                                     |
-|:-----------:|:------------------------------------------------------------:|
+|-------------|--------------------------------------------------------------|
 | fsbl1       | First stage boot loader (Arm Trusted Firmware (TF-A)))       |
 | fsbl2       | Copy of fsbl1                                                |
 | metadata1   | 9                                                            |
