@@ -16,9 +16,10 @@
 <br>
   
 <img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/stm32cubeprogrammer2.png" width=75% height=75%>
+
 <b>Figure 2.1: Flashing the STM32MP157F-DK2 Board with STM32CubeProgrammer</b>
 <br>
-<img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/stm32cubeprogrammer1.png" width=75% height=75%>
+
 
 
 ## **3. Wifi Connectivity**
