@@ -11,10 +11,13 @@
 <p align="center">
 <br>
 
-The STM32MP157F-DK2 discovery board offers Arm Dual Cortex-A7 800 MHz, Arm Cortex-M4 real-time coprocessor, 3D GPU, TFT/MIPI DSI displays, Secure boot and Cryptography. Complete details may be found at <a href="#1">[1]</a>.   
+The STM32MP157F-DK2 discovery board (as part of the STM32MP157 series) offers Arm Dual Cortex-A7 800 MHz, Arm Cortex-M4 real-time coprocessor, 3D GPU, TFT/MIPI DSI displays, Secure boot and Cryptography. Complete details may be found at <a href="#1">[1]</a>.   
+As such, this line of devices offers the ability to run Linux embedded applications on the A7, or bare metal and RTOS on the M4. A hybrid configuration allows for strict real time application on the M4 core combined with powerful signal process analysis and rich graphing ability on the A7 core, with interprocess communication making it possible for the A7 and M4 applications to communicate with each other in a meaningful way.
 
-
-
+The ideal modern embedded system will be able to provide both strict real-time constraints and a plethora of functionality such as internet connectivity, high value signal processing, rich graphing features and touch screen control.
+  
+This article describes the features of the meta-stm32mp1-custom Yocto layer. The development environment, recommended by ST Microelectronics, has utilised Ubuntu 22.04 running on a VMWare virtual machine.
+    
 
 
 <br>
