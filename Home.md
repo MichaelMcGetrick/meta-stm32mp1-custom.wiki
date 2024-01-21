@@ -11,12 +11,12 @@
 <p align="center">
 <br>
 <br>
-The STM32MP157F-DK2 discovery board (as part of the STMicroelectronics STM32MP157 series) offers Arm Dual Cortex-A7 800 MHz, Arm Cortex-M4 real-time coprocessor, 3D GPU, TFT/MIPI DSI display, Secure boot and Cryptography. In addtion, this board offers a Murata 1DX chipset providing Wifi and Bluetooth functionallity. Complete details may be found at <a href="#1">[1]</a>.   
-As such, the board offers the ability to run Linux embedded applications on the A7, or bare metal and RTOS on the M4. A hybrid configuration allows for strict real time application on the M4 core combined with powerful signal process analysis and rich graphing ability on the A7 core, with interprocess communication making it possible for the A7 and M4 applications to communicate with each other. In addition, 
+The STM32MP157F-DK2 discovery board (as part of the STMicroelectronics STM32MP157 series) offers Arm Dual Cortex-A7 800 MHz, Arm Cortex-M4 real-time coprocessor, 3D GPU, TFT/MIPI DSI display, Secure boot and Cryptography. In addition, this board offers a Murata 1DX chipset providing Wifi and Bluetooth functionallity. Complete details may be found at <a href="#1">[1]</a>.   
+As such, the board offers the ability to run Linux embedded applications on the A7, or bare metal and RTOS on the M4. A hybrid configuration allows for strict real time application on the M4 core combined with powerful signal process analysis and rich graphing ability on the A7 core, with interprocess communication making it possible for the A7 and M4 applications to communicate with each other.  
 
 The ideal modern embedded system will be able to provide both strict real-time constraints and a plethora of functionality such as internet connectivity, high value signal processing and artificial intelligence, rich graphing features and touch screen capability.
   
-This article describes the features of the meta-stm32mp1-custom Yocto layer for the STM32157F-DK2. It describes the current main features of the layer - Wifi connectivity and a simple I2C application. Finally, the project wll evaluate how well the board can handle a SPI-based signal processing application using graphics to trace EEG biological signals, analyse patterns with Fourier transforms and pattern recognition, touch screen control and  the uploading of processed data to the cloud.   
+This article describes the features of the meta-stm32mp1-custom Yocto layer for the STM32157F-DK2. It describes the current main features of the layer - Wifi connectivity and a simple I2C application. Finally, the project wll evaluate how well the board can handle a SPI-based signal processing application using graphics to trace EEG biological signals, analyse waveforms with Fourier transforms and pattern recognition, touch screen control and  the uploading of processed data to the cloud.   
 
 The development environment, recommended by ST Microelectronics, employs Ubuntu 22.04 LTS running on a VMWare virtual machine.
     
@@ -29,7 +29,7 @@ The development environment, recommended by ST Microelectronics, employs Ubuntu 
 
 ## **2. Flashing the SD Card**
 <br>
-After the Linux image for the STM32157F-DK2 has been successfully built, it must be flashed to the SD Card. ST offers a comprehensive set of development tools for MCUs and MPUs one of which is the STM32CubeProgrammer <a href="#2">[2]</a>. Although flashing to the SD card can be performed using the Linux facility <b>dd</b>, it is recommended that the STM Programmer be used for this purpose. Figure 2.1 illustrates the use of STM32CubeProgrammer.
+After the Linux image for the STM32157F-DK2 has been successfully built, it must be flashed to the SD Card. ST offers a comprehensive set of development tools for MCUs and MPUs one of which is the STM32CubeProgrammer <a href="#2">[2]</a>. Although flashing to the SD card can be performed using the Linux facility <b>dd</b>, it is recommended that the STM Programmer be used for this purpose. Figure 2.1 illustrates the use of STM32CubeProgrammer. A USB-C OTG cable between the host development machine and the target board is used for this purpose.
 <br>
 <br>   
 <img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/stm32cubeprogrammer2.png" width=75% height=75%>
