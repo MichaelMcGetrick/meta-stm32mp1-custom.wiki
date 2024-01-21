@@ -15,7 +15,7 @@ As such, the board offers the ability to run Linux embedded applications on the 
 
 The ideal modern embedded system will be able to provide both strict real-time constraints and a plethora of functionality such as internet connectivity, high value signal processing and artificial intelligence, rich graphing features and touch screen capability.
   
-This article describes the features of the meta-stm32mp1-custom layer for the STM32157F-DK2: Yocto recipes, device tree and Wifi configurations for successful deployment. Finally, in Section 5, the article will describe how well the board can handle a SPI-based signal processing application using graphics to trace EEG biological signals, analyse waveforms with Fourier transforms and pattern recognition, touch screen control and  the uploading of processed data to the cloud.   
+This article describes the features of the meta-stm32mp1-custom layer for the STM32157F-DK2: Yocto recipes, device tree and Wifi configurations for successful deployment of Wifi and a simple I2C applcation. Finally, in Section 5 (currently under development), the article will describe how well the board can handle a SPI-based signal processing application using graphics to trace EEG biological signals, analyse waveforms with Fourier transforms and pattern recognition, touch screen control and the uploading of processed data to the cloud.   
 
 The development environment, recommended by ST Microelectronics, employs Ubuntu 22.04 LTS running on a VMWare virtual machine.
     
