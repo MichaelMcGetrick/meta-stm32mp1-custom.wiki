@@ -100,7 +100,7 @@ Before building the Linux image for the STM32157f-dk2 target, the access credent
 ```bitbake
 wpa_passphrase SSID PASSWORD >> recipes-connectivity/wpa-supplicant/files/wpa_supplicant-wlan0.conf
 ```
-providing the relevant values for SSID and PASSWORD. The placeholder network placeholder code in wpa_supplicant-wlan0.conf may now be removed.
+providing the relevant values for SSID and PASSWORD. The placeholder network code in wpa_supplicant-wlan0.conf may now be removed.
 <br>
 <br>
 <a id="systemd"><h4>3.4 Systemd and automatic configuration for Wifi at startup</h4></a>
