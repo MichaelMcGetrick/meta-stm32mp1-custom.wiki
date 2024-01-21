@@ -4,11 +4,10 @@
 <br>
 
 
-<!--- <p align="center"> --->
 <div align = "center">
    <img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/stm32mp157.png" width=50% height=50%>
+<h6>STM32MP157F-DK2 Board with TFT / DSI Display</h6>
 </div>
-<!--- </p> --->
 <p align="center">
 <div align = "center">
   <h6>STM32MP157F-DK2 Board with TFT / DSI Display</h6>
