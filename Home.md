@@ -11,11 +11,11 @@
 <br>
 <br>
 The STM32MP157F-DK2 discovery board (as part of the STMicroelectronics STM32MP157 series) offers Arm Dual Cortex-A7 800 MHz, Arm Cortex-M4 real-time coprocessor, 3D GPU, TFT/MIPI DSI display, Secure boot and Cryptography. In addition, this board offers a Murata 1DX chipset providing Wifi and Bluetooth functionallity. Complete details may be found at <a href="#1">[1]</a>.   
-As such, the board offers the ability to run Linux embedded applications on the A7, or bare metal and RTOS on the M4. A hybrid configuration allows for strict real time application on the M4 core combined with powerful signal process analysis and rich graphing ability on the A7 core, with interprocess communication making it possible for the A7 and M4 applications to communicate with each other.  
+As such, the board offers the ability to run Linux embedded applications on the A7, or bare metal and RTOS on the M4. A hybrid configuration allows for strict real time application on the M4 core combined with powerful signal process analysis and rich graphing ability on the A7 core, with interprocess communication possible between the A7 and M4 applications.  
 
 The ideal modern embedded system will be able to provide both strict real-time constraints and a plethora of functionality such as internet connectivity, high value signal processing and artificial intelligence, rich graphing features and touch screen capability.
   
-This article describes the features of the meta-stm32mp1-custom Yocto layer for the STM32157F-DK2. It describes the current main features of the layer - Wifi connectivity and a simple I2C application. Finally, the project wll evaluate how well the board can handle a SPI-based signal processing application using graphics to trace EEG biological signals, analyse waveforms with Fourier transforms and pattern recognition, touch screen control and  the uploading of processed data to the cloud.   
+This article describes the features of the meta-stm32mp1-custom layer for the STM32157F-DK2: Yocto recipes, device tree and Wifi configurations for successful deployment. Finally, in Section 5, the article will describe how well the board can handle a SPI-based signal processing application using graphics to trace EEG biological signals, analyse waveforms with Fourier transforms and pattern recognition, touch screen control and  the uploading of processed data to the cloud.   
 
 The development environment, recommended by ST Microelectronics, employs Ubuntu 22.04 LTS running on a VMWare virtual machine.
     
