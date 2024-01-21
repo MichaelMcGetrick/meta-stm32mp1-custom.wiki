@@ -118,7 +118,7 @@ Similarly, a recipe to install wpa_supplicant and configure the Wifi to start au
 
 ## **4. Setting up an I2C Application**
 
- The DS3231 Real Time Clock (RTC) module is an I2C peripheral that provides Date/Time and temperature data <a href="#7">[7]</a>. Additionally, there is an EEPROM on board that can also be accessed via an I2C bus. The sections below describe how an I2C application may be set up to communicate  with this peripheral.
+ The DS3231 Real Time Clock (RTC) module is an I2C peripheral that provides Date/Time and temperature data <a href="#7">[7]</a>. Additionally, there is an onboard EEPROM that can also be accessed via an I2C bus. The sections below describe how an I2C application may be set up to communicate  with this peripheral.
 <br>
 <br>
 #### **4.1 Pin configuration and modifying the Device Tree**
