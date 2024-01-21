@@ -27,8 +27,8 @@ The development environment, recommended by ST Microelectronics, employs Ubuntu 
 
 
 ## **2. Flashing the SD Card**
-<br>
-After the Linux image for the STM32157F-DK2 has been successfully built, it must be flashed to the SD Card. ST offers a comprehensive set of development tools for MCUs and MPUs one of which is the STM32CubeProgrammer <a href="#2">[2]</a>. Although flashing to the SD card can be performed using the Linux facility <b>dd</b>, it is recommended that the STM Programmer be used for this purpose. Figure 2.1 illustrates the use of STM32CubeProgrammer. A USB-C OTG cable between the host development machine and the target board is used for this purpose.
+
+After the Linux image for the STM32157F-DK2 has been successfully built, it must be flashed to the SD card. ST offers a comprehensive set of development tools for MCUs and MPUs one of which is the STM32CubeProgrammer <a href="#2">[2]</a>. Although flashing to the SD card can be performed using the Linux facility <b>dd</b>, it is recommended that the Programmer be used for this purpose. Figure 2.1 illustrates the use of STM32CubeProgrammer. A USB-C OTG cable between the host development machine and the target board is used for this purpose.
 <br>
 <br>   
 <img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/stm32cubeprogrammer2.png" width=75% height=75%>
