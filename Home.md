@@ -37,6 +37,7 @@ After the Linux image for the STM32157F-DK2 has been successfully built, it must
 
 
 
+<br>
 The correct FlashLayout file must be selected - in this case "FlashLayout_sdcard_stm32mp157f-dk2-optee.tsv". It must also be ensured that the on-board boot switches are set to the OFF position. The Programmer flashes sequentially each of the partitions required such as first stage and second stage bootloader, root file system and user file system. More details of the flash mapping may be found at <a href="#9">[9]</a>. 
 
 <br>
