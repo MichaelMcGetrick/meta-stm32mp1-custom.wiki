@@ -207,7 +207,7 @@ IMAGE_INSTALL:append = " i2c-tools"
 <br>
 in order to bake these tools into the Linux image. Figure 4.2 shows the output of running the <b>i2cdetect</b> facility on the target.
 <br>
-
+<br>
 <img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/i2cdetect_tool1.png" width=75% height=75%>
 
 <b>Figure 4.2: Output of i2cdetect Tool showing the i2c addresses for the DS3231 Module</b>
