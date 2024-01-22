@@ -239,8 +239,8 @@ The application spiapp is currently a simple placeholder for a spi-based real ti
 
 
 
-## **5. Implement Qt5 for Display of Real Time Data on an SPI Bus**
-TBD
+## **5. Real Time Data Processing and Graphic Display via the SPI Bus**
+This section describes how a EEG signal routed through the SPI- MCP8000 ADC can be processed and traed on the onboard TFT/DSI display. The aim will be to port existing graphics software (see repo xxxx) to the STM32MP1 environment for provision of real time display. Signal data processing, such as Fourier transform analysis and relevant pattern recongition techniques will be used to ascertain certain properties of the signal for diagnostic purposes. Relevant data will be streamed to a cloud facility.  
 
 ### **References**
 1. <a id="1" href="https://www.st.com/en/microcontrollers-microprocessors/stm32mp157f.html">https://www.st.com/en/microcontrollers-microprocessors/stm32mp157f.html</a> <br>
