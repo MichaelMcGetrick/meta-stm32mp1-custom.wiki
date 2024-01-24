@@ -10,7 +10,7 @@
 </div>
 <br>
 <br>
-The STM32MP157F-DK2 discovery board (as part of the STMicroelectronics STM32MP157 series) offers Arm Dual Cortex-A7 800 MHz, Arm Cortex-M4 real-time coprocessor, 3D GPU, TFT/MIPI DSI display, Secure boot and Cryptography. In addition, this board offers a Murata 1DX chipset providing Wifi and Bluetooth functionallity. Complete details may be found at <a href="#1">[1]</a>.   
+The STM32MP157F-DK2 discovery board (as part of the STMicroelectronics STM32MP157 series) offers Arm Dual Cortex-A7 800 MHz, Arm Cortex-M4 real-time coprocessor, 3D GPU, TFT/MIPI DSI display, Secure boot and Cryptography. In addition, this board offers a Murata 1DX chipset providing Wifi and Bluetooth functionality. Complete details may be found at <a href="#1">[1]</a>.   
 As such, the board offers the ability to run Linux embedded applications on the A7, or bare metal and RTOS on the M4. A hybrid configuration allows for strict real time application on the M4 core combined with powerful signal process analysis and rich graphing ability on the A7 core, with interprocess communication possible between the A7 and M4 applications.  
 
 The ideal modern embedded system will be able to provide both strict real-time constraints and a plethora of functionality such as internet connectivity, high value signal processing and artificial intelligence, rich graphing features and touch screen capability.
@@ -178,7 +178,7 @@ To apply the modifcation to the device tree code, a suitable patch is applied in
 ```com
 cp tmp/work-shared/stm32mp1/kernel-source/arch/arm/boot/dts/stm32mp157f-dk2.dts ~/Documents
 cd ~/Documents
-cp stm32mp157d-dk1.dts ctm32mp157f-dk2.dts.orig
+cp stm32mp157f-dk2.dts ctm32mp157f-dk2.dts.orig
 ```
 The &i2c5 device tree node shown above is then added to the copy, and a comparison made using the <b>git diff</b> facility:
 ```com
