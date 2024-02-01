@@ -252,6 +252,23 @@ SPI functionality is provided to the Arduino-compatible connectors C13 of the ST
 | CN13     | 5            |PE13        |SPI4_MISO    |
 | CN13     | 6            |PE11        |SPI4_SCK     |
 
+Like the I2C5 bus, the SPI4 bus is not enabled by default. The device tree is modified by adding the following to the board-specific stm32mp157f-dk2.dts file :
+```dts
+&spi4 {
+	pinctrl-names = "default", "sleep";
+	pinctrl-0 = <&spi4_pins_b>;
+	pinctrl-1 = <&spi4_sleep_pins_b>;
+	status = "okay";
+	cs-gpios= <&gpioe 11 0>;
+		
+	spidev@0{
+	        compatible = "mjmtek,mcp3008";	
+	        reg = <0>;  /* CS #0 */
+	        spi-max-frequency = <1000000>;
+	    };
+};
+```
+<br
 
 ### **References**
 1. <a id="1" href="https://www.st.com/en/microcontrollers-microprocessors/stm32mp157f.html">https://www.st.com/en/microcontrollers-microprocessors/stm32mp157f.html</a> <br>
