@@ -268,11 +268,7 @@ Like the I2C5 bus, the SPI4 bus is not enabled by default. The device tree is mo
 	    };
 };
 ```
-The mcp3008 peripheral device is driven by a custom kernel module identified by the campatible string. To apply the modifcation to the device tree code, another suitable patch is applied to the board device tree. 
-<br>
-The custom kernel recipe append file to apply the patch is modified to add the SPI4 bus patch. 
-<br>
-The contents of the patch file may be seen here: <br>
+The mcp3008 peripheral device is driven by a custom kernel module identified by the campatible string. To apply the modifcation to the device tree code, another suitable patch is applied to the board device tree. The custom kernel recipe append file to apply the patch is modified to add the SPI4 bus patch. The contents of the patch file may be seen here: <br>
 https://github.com/MichaelMcGetrick/meta-stm32mp1-custom/blob/master/recipes-kernel/linux/stm32mp1/0003-add-spi4-custom_userspace-dts.patch
 <br>
 <br>
