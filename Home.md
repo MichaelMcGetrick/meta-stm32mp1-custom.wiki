@@ -242,6 +242,17 @@ The application spiapp is currently a simple placeholder for a spi-based real ti
 ## **5. Real Time Data Processing and Graphic Display via the SPI Bus**
 This section describes how a EEG signal routed through the MCP3008 ADC can be processed and traced on the onboard TFT/DSI display. The aim will be to port existing graphics software (https://github.com/MichaelMcGetrick/Simple-Graphics) to the STM32MP1 environment for provision of real time display (GTK or Qt). Signal data processing, such as Fourier transform analysis and relevant pattern recognition techniques, will be used to ascertain certain properties of the signal for diagnostic purposes. Relevant data will be streamed to a cloud facility.  
 
+#### **5.1 Pin configuration and modifying the Device Tree**
+SPI functionality is provided to the Arduino-compatible connectors C13 of the STM32MP157F-DK2 board. The table below defines the required pin mappings:
+<br>
+| Connector| Arduino Pin  | STM32 Pin  | DS3231 Pin  |
+|:--------:|:------------:|:----------:|:-----------:|
+| CN13     | 3            |PE11        |SPI4_NSS     | 
+| CN13     | 4            |PE14        |SPI4_MOSI    |
+| CN13     | 5            |PE13        |SPI4_MISO    |
+| CN13     | 6            |PE11        |SPI4_SCK     |
+
+
 ### **References**
 1. <a id="1" href="https://www.st.com/en/microcontrollers-microprocessors/stm32mp157f.html">https://www.st.com/en/microcontrollers-microprocessors/stm32mp157f.html</a> <br>
 2. <a id="2" href="https://www.st.com/en/development-tools/stm32cubeprog.html">https://www.st.com/en/development-tools/stm32cubeprog.html</a> <br>
