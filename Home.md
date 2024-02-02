@@ -306,9 +306,10 @@ figure 5.1 shows the use of a Digilent Analog Discovery 2 signal generator to pr
 <b>Figure 5.2: Minicom terminal showing output from the MCP3008 ADC</b>
 <br>
 <br>
+<br>
 <img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/digilent_mcp3008.jpg" width=60% height=60%>
 <br>
-<b>Figure 5.3: Circuit connections for STM32MP157, MCP3008 and And Analog Discovery 2 </b>
+<b>Figure 5.3: Circuit connections for MCP3008 ADC </b>
 <br>
 <br>
 <br>
