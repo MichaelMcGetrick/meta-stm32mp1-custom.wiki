@@ -288,18 +288,21 @@ https://github.com/MichaelMcGetrick/meta-stm32mp1-custom/blob/master/recipes-mcp
 <br>
 <br>
 #### **5.3 Testing data collection on the SPI bus**
-The spi bus and mcp3008 data collection can be tested using the program *****. Since the kernel module is built as a loadable kernel module, it must be loaded into the kernel using either modprode or insmod. Then, the test program is run within the target:
+On the target, the kernel module mcp3008.ko is located in /lib/modules/6.1.28/extra. The test program may be found at ***** .The spi bus and mcp3008 data collection can be tested using the program *****. Since the kernel module is built as a loadable kernel module, it must be loaded into the kernel using either modprode or insmod. Then, the test program may be run:
 ```bitbake
 cd /usr/temp
 insmod /lib/modules/6.1.28.extra/mcp3008.ko
 ./spi_app
 ```
+figure 5.1 shows the use of a Digilent Analog Discovery 2 signal generator to provide an analog system to the input of the MCP3008. For this simple test, the MCP3008 is sampling at 100Hz. Figure 5.2 shows the ouput of the MCP3008 in a Minocom terminal.  
 
 <img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/digilent.png" width=75% height=75%>
 <br>
+<b>Figure 5.1: Using the Digilent Analog Discovery 2 to generate a steady 2V output</b>
 <br>
 <img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/mcp3008_out.png" width=75% height=75%>
-
+<br>
+<b>Figure 5.2: Minicom terminal showing output from the MCP3008 ADC</b>
 <br>
 <br>
 <br>
