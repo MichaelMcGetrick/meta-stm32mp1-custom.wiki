@@ -245,7 +245,7 @@ This section describes how a EEG signal routed through the MCP3008 ADC can be pr
 #### **5.1 Pin configuration and modifying the Device Tree**
 SPI functionality is provided to the Arduino-compatible connectors C13 of the STM32MP157F-DK2 board. The table below defines the required pin mappings:
 <br>
-| Connector| Arduino Pin  | STM32 Pin  | DS3231 Pin  |
+| Connector| Arduino Pin  | STM32 Pin  | Function    |
 |:--------:|:------------:|:----------:|:-----------:|
 | CN13     | 3            |PE11        |SPI4_NSS     | 
 | CN13     | 4            |PE14        |SPI4_MOSI    |
