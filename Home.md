@@ -273,8 +273,15 @@ https://github.com/MichaelMcGetrick/meta-stm32mp1-custom/blob/master/recipes-ker
 <br>
 <br>
 <br>
-
-
+#### **5.2 Building a custom kernel module**
+<br>
+<br>
+<br>
+#### **5.3 Testing data collection on the SPI bus**
+<br>
+<br>
+<br>
+<br>
 ### **References**
 1. <a id="1" href="https://www.st.com/en/microcontrollers-microprocessors/stm32mp157f.html">https://www.st.com/en/microcontrollers-microprocessors/stm32mp157f.html</a> <br>
 2. <a id="2" href="https://www.st.com/en/development-tools/stm32cubeprog.html">https://www.st.com/en/development-tools/stm32cubeprog.html</a> <br>
