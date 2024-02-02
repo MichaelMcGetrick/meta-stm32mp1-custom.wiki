@@ -294,7 +294,7 @@ cd /usr/bin
 insmod /lib/modules/6.1.28/extra/mcp3008.ko
 ./spi_app
 ```
-figure 5.1 shows the use of a Digilent Analog Discovery 2 signal generator to provide an analog system to the input of the MCP3008. For this simple test, the MCP3008 is sampling at 100Hz. Figure 5.2 shows the ouput of the MCP3008 in a Minicom terminal. The layout and connections between the STM32MP157F, MCP3008 and Digilent signal generator are illustrated in Figure 5.3.  
+Figure 5.1 shows the use of a Digilent Analog Discovery 2 signal generator to provide an analog system to the input of the MCP3008. For this simple test, the MCP3008 is sampling at 100Hz. Figure 5.2 shows the ouput of the MCP3008 in a Minicom terminal. The layout and connections between the STM32MP157F, MCP3008 and Digilent signal generator are illustrated in Figure 5.3.  
 
 <img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/digilent.png" width=75% height=75%>
 <br>
