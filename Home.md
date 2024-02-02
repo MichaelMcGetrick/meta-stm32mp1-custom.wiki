@@ -310,7 +310,10 @@ figure 5.1 shows the use of a Digilent Analog Discovery 2 signal generator to pr
 <img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/digilent_mcp3008.jpg" width=60% height=60%>
 <br>
 <b>Figure 5.3: Circuit connections for MCP3008 ADC </b>
-<br>
+
+
+
+
 ### **References**
 1. <a id="1" href="https://www.st.com/en/microcontrollers-microprocessors/stm32mp157f.html">https://www.st.com/en/microcontrollers-microprocessors/stm32mp157f.html</a> <br>
 2. <a id="2" href="https://www.st.com/en/development-tools/stm32cubeprog.html">https://www.st.com/en/development-tools/stm32cubeprog.html</a> <br>
