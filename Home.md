@@ -283,7 +283,7 @@ IMAGE_INSTALL:append = " mcp3008-mod"
 to the custom-image.bb file.
 
 The recipe file is loacated at:<br>
-https://github.com/MichaelMcGetrick/meta-stm32mp1-custom/blob/master/recipes-mcp/mcp3008-mod/mcp3008-mod_0.1.bb 
+https://github.com/MichaelMcGetrick/meta-stm32mp1-custom/blob/master/recipes-mcp/mcp3008-mod/mcp3008-mod_0.1.bb. 
 <br>
 <br>
 <br>
