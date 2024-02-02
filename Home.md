@@ -226,7 +226,7 @@ The instruction to bake the application into the Linux image is found at meta-st
 ```bitbake
 IMAGE_INSTALL += "gettime spiapp" 
 ```
-The application spiapp is currently a simple placeholder for a spi-based real time data retrieval and display on the STM32MP157F-DK2 display unit. 
+The application spiapp is currently a simple spi-based test program for for data retrieval of the MCP3008 ADC peripheral. 
  <br>
  
 <img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/i2c_app.png" width=75% height=75%>
@@ -288,7 +288,7 @@ https://github.com/MichaelMcGetrick/meta-stm32mp1-custom/blob/master/recipes-mcp
 <br>
 <br>
 #### **5.3 Testing data collection on the SPI bus**
-On the target, the kernel module mcp3008.ko is located in /lib/modules/6.1.28/extra. The test program may be found at ***** .The spi bus and mcp3008 data collection can be tested using the program *****. Since the kernel module is built as a loadable kernel module, it must be loaded into the kernel using either modprode or insmod. Then, the test program may be run:
+On the target, the kernel module mcp3008.ko is located in /lib/modules/6.1.28/extra. The spi bus and mcp3008 data collection can be tested using the program located at https://github.com/MichaelMcGetrick/meta-stm32mp1-custom/tree/master/recipes-apps/spi_app/files/src. Since the kernel module is built as a loadable kernel module, it must be loaded into the kernel using either modprode or insmod. Then, the test program may be run:
 ```bitbake
 cd /usr/temp
 insmod /lib/modules/6.1.28.extra/mcp3008.ko
