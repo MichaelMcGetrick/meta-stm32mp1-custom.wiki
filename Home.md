@@ -288,7 +288,18 @@ https://github.com/MichaelMcGetrick/meta-stm32mp1-custom/blob/master/recipes-mcp
 <br>
 <br>
 #### **5.3 Testing data collection on the SPI bus**
+The spi bus and mcp3008 data collection can be tested using the program *****. Since the kernel module is built as a loadable kernel module, it must be loaded into the kernel using either modprode or insmod. Then, the test program is run within the target:
+```bitbake
+cd /usr/temp
+insmod /lib/modules/6.1.28.extra/mcp3008.ko
+./spi_app
+```
+
+<img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/digilent.png" width=75% height=75%>
 <br>
+<br>
+<img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/mcp3008-out.png" width=75% height=75%>
+
 <br>
 <br>
 <br>
