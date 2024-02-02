@@ -278,15 +278,10 @@ In order to collect data, a custom loadable kernel module has been written (as a
 https://github.com/MichaelMcGetrick/meta-stm32mp1-custom/tree/master/recipes-mcp/mcp3008-mod/files. An accompanying Makefile is also provided that will be required by the Yocto recipe to build the kernel module.
 To ensure that the kernel module is baked into the image, we add:
 ```bitbake
-IMAGE_INSTALL:append = " i2c-tools" 
-```
-
-```bitbake
 IMAGE_INSTALL:append = " mcp3008-mod" 
 ```
 to the custom-image.bb file.
 
-<br>
 The recipe file is loacated at:<br>
 https://github.com/MichaelMcGetrick/meta-stm32mp1-custom/blob/master/recipes-mcp/mcp3008-mod/mcp3008-mod_0.1.bb 
 
