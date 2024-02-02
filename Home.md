@@ -268,7 +268,7 @@ Like the I2C5 bus, the SPI4 bus is not enabled by default. The device tree is mo
 	    };
 };
 ```
-The mcp3008 peripheral device is driven by a custom kernel module identified by the campatible string. To apply the modifcation to the device tree code, another suitable patch is applied to the board device tree. Care must be taken to ensure that a chip select pin is configured correctly with the cs-gpios attribute; otherwise the spi device will not be activated. The custom kernel recipe append file to apply the patch is modified to add the SPI4 bus patch. The contents of the patch file may be seen here: <br>
+The mcp3008 peripheral device is driven by a custom kernel module identified by the compatible string. To apply the modifcation to the device tree code, another suitable patch is applied to the board device tree. Care must be taken to ensure that a chip select pin is configured correctly with the cs-gpios attribute; otherwise the spi device will not be activated. The custom kernel recipe append file to apply the patch is modified to add the SPI4 bus patch. The contents of the patch file may be seen here: <br>
 https://github.com/MichaelMcGetrick/meta-stm32mp1-custom/blob/master/recipes-kernel/linux/stm32mp1/0003-add-spi4-custom_userspace-dts.patch
 <br>
 <br>
@@ -282,7 +282,7 @@ IMAGE_INSTALL:append = " mcp3008-mod"
 ```
 to the custom-image.bb file.
 
-The recipe file is loacated at:<br>
+The recipe file is located at:<br>
 https://github.com/MichaelMcGetrick/meta-stm32mp1-custom/blob/master/recipes-mcp/mcp3008-mod/mcp3008-mod_0.1.bb. 
 <br>
 <br>
@@ -291,7 +291,7 @@ https://github.com/MichaelMcGetrick/meta-stm32mp1-custom/blob/master/recipes-mcp
 On the target, the kernel module mcp3008.ko is located in /lib/modules/6.1.28/extra. The spi bus and mcp3008 data collection can be tested using the program located at https://github.com/MichaelMcGetrick/meta-stm32mp1-custom/tree/master/recipes-apps/spi_app/files/src. Since the kernel module is built as a loadable kernel module, it must be loaded into the kernel using either modprode or insmod. Then, the test program may be run:
 ```bitbake
 cd /usr/bin
-insmod /lib/modules/6.1.28.extra/mcp3008.ko
+insmod /lib/modules/6.1.28/extra/mcp3008.ko
 ./spi_app
 ```
 figure 5.1 shows the use of a Digilent Analog Discovery 2 signal generator to provide an analog system to the input of the MCP3008. For this simple test, the MCP3008 is sampling at 100Hz. Figure 5.2 shows the ouput of the MCP3008 in a Minicom terminal. The layout and connections between the STM32MP157F, MCP3008 and Digilent signal generator are illustrated in Figure 5.3.  
