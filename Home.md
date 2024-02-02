@@ -300,7 +300,8 @@ figure 5.1 shows the use of a Digilent Analog Discovery 2 signal generator to pr
 <br>
 <b>Figure 5.1: Using the Digilent Analog Discovery 2 to generate a steady 2V output</b>
 <br>
-<img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/mcp3008_out.png" width=75% height=75%>
+<br>
+<img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/mcp3008_out.png" width=60% height=60%>
 <br>
 <b>Figure 5.2: Minicom terminal showing output from the MCP3008 ADC</b>
 <br>
