@@ -226,7 +226,7 @@ The instruction to bake the application into the Linux image is found at meta-st
 ```bitbake
 IMAGE_INSTALL += "gettime spiapp" 
 ```
-The application spiapp is currently a simple spi-based test program for for data retrieval of the MCP3008 ADC peripheral. 
+The application spiapp is currently a simple spi-based test program for data retrieval of the MCP3008 ADC peripheral. 
  <br>
  
 <img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/i2c_app.png" width=75% height=75%>
