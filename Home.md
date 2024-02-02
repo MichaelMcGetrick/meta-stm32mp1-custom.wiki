@@ -298,7 +298,7 @@ insmod /lib/modules/6.1.28.extra/mcp3008.ko
 <img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/digilent.png" width=75% height=75%>
 <br>
 <br>
-<img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/mcp3008-out.png" width=75% height=75%>
+<img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/mcp3008_out.png" width=75% height=75%>
 
 <br>
 <br>
