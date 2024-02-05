@@ -312,11 +312,12 @@ Figure 5.1 shows the use of a Digilent Analog Discovery 2 signal generator to pr
 <b>Figure 5.3: Circuit connections for MCP3008 ADC </b>
 <br>
 <br>
-It is useful to work with a loadable kernel module when regular changes are made to the module during the development stage. As a standalone module it can be built quickly and separatelyt from the kernel image and easily transferred to the target. However, when the module has been developed, and is stable, it is far more useful to compile the module as built-in module. Then, the module can be configured as a part of the kernel configuration and added to the menuconfig facility. Figure 5.4 shows an entry for the MCP3008 driver within menuconfig allowing it to be enabled and built-in or disabled. 
+It is useful to work with a loadable kernel module when regular changes are made to the module during the development stage. As a standalone module it can be built quickly and separatelyt from the kernel image and easily transferred to the target. However, when the module has been developed, and is stable, it is far more useful to compile the module as a built-in module. Then, the module can be configured as a part of the kernel configuration and added to the menuconfig facility. A patch has been implemented to add the driver to the kernel configuration. Figure 5.4 shows an entry for the MCP3008 driver within menuconfig allowing it to be enabled as a built-in module. 
 <br> 
+<br>
 <img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/menuconfig_mcpdriver1.png" width=60% height=60%>
 <br>
-<b>Figure 5.4: Menuconfig listing the MCP3008 Driver</b>
+<b>Figure 5.4: Menuconfig listing driver for Microchip MCP3008 device</b>
 
 
 ### **References**
