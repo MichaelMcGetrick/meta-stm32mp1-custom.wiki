@@ -314,8 +314,8 @@ Figure 5.1 shows the use of a Digilent Analog Discovery 2 signal generator to pr
 <br>
 It is useful to work with a loadable kernel module when regular changes are made to the module during the development stage. As a standalone module it can be built quickly and separatelyt from the kernel image and easily transferred to the target. However, when the module has been developed, and is stable, it is far more useful to compile the module as built-in module. Then, the module can be configured as a part of the kernel configuration and added to the menuconfig facility. Figure 5.4 shows an entry for the MCP3008 driver within menuconfig allowing it to be enabled and built-in or disabled. 
 <br> 
-<img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/menuconfig_mcp3008driver1.png" width=60% height=60%>
-<b>Figure 5.4: Menuconfig showing an entry for the MCP3008 Driver under the character device driver section </b>
+<img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/menuconfig_mcpdriver1.png" width=60% height=60%>
+<b>Figure 5.4: Menuconfig showing MCP3008 Driver under the character device driver section </b>
 
 
 ### **References**
