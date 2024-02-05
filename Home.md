@@ -316,7 +316,7 @@ It is useful to work with a loadable kernel module when regular changes are made
 <br> 
 <img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/menuconfig_mcpdriver1.png" width=60% height=60%>
 <br>
-<b>Figure 5.4: Menuconfig showing MCP3008 Driver under the character device driver section </b>
+<b>Figure 5.4: Menuconfig listing the MCP3008 Driver</b>
 
 
 ### **References**
