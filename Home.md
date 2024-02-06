@@ -312,10 +312,25 @@ Figure 5.1 shows the use of a Digilent Analog Discovery 2 signal generator to pr
 <b>Figure 5.3: Circuit connections for MCP3008 ADC </b>
 <br>
 <br>
-It is useful to work with a loadable kernel module when regular changes are made to the module during the development stage. As a standalone module it can be built quickly and separatelyt from the kernel image and easily transferred to the target. However, when the module has been developed, and is stable, it is far more useful to compile the module as a built-in module. Then, the module can be configured as a part of the kernel configuration and added to the menuconfig facility. A patch has been implemented to add the driver to the kernel configuration and is located at <br>
+It is useful to work with a loadable kernel module when regular changes are made to the module during the development stage. As a standalone module it can be built quickly and separatelyt from the kernel image and easily transferred to the target. However, when the module has been developed, and is stable, it is far more useful to compile the module as a built-in module. Then, the module can be configured as a part of the kernel configuration and added to the menuconfig facility. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+A patch has been implemented to add the driver to the kernel configuration and is located at <br>
 https://github.com/MichaelMcGetrick/meta-stm32mp1-custom/blob/master/recipes-kernel/linux/stm32mp1/0001-mcp-char-driver.patch<br>
 The bbappend file https://github.com/MichaelMcGetrick/meta-stm32mp1-custom/blob/master/recipes-kernel/linux/linux-stm32mp_%25.bbappend with <br>
-is modified with
+is modified with <br>
 ```bitbake
 SRC_URI += "file://0001-mcp-char-driver.patch"
 ```
