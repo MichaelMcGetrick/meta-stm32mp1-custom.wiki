@@ -316,19 +316,9 @@ It is useful to work with a loadable kernel module when regular changes are made
 
 
 
-
-
-
-
-
-
-
-
-
-
-
 A patch has been implemented to add the driver to the kernel configuration and is located at <br>
-https://github.com/MichaelMcGetrick/meta-stm32mp1-custom/blob/master/recipes-kernel/linux/stm32mp1/0001-mcp-char-driver.patch<br>
+https://github.com/MichaelMcGetrick/meta-stm32mp1-custom/blob/master/recipes-kernel/linux/stm32mp1/0001-mcp-char-driver.patch .<br>
+<br>
 The bbappend file https://github.com/MichaelMcGetrick/meta-stm32mp1-custom/blob/master/recipes-kernel/linux/linux-stm32mp_%25.bbappend is modified with: <br>
 ```bitbake
 SRC_URI += "file://0001-mcp-char-driver.patch"
