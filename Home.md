@@ -319,16 +319,24 @@ It is useful to work with a loadable kernel module when regular changes are made
 A patch has been implemented to add the driver to the kernel configuration and is located at <br>
 https://github.com/MichaelMcGetrick/meta-stm32mp1-custom/blob/master/recipes-kernel/linux/stm32mp1/0001-mcp-char-driver.patch .<br>
 In order to create this patch, a git repo of the current kernel-source, found in the Yocto build directory, is first created.
-A suitable sub-folder within the drivers directory of the kernel source is then created (in this case mcpdriver under the char folder).
+A suitable sub-folder within the drivers directory of the kernel source is then created (in this case <i>mcpdriver</i> under the <i>char</i> folder).
 The kernel souce code for the loadable kernel module is copied to this directory and then a Makefile and Kconfig file created. The Kconfig
-file configures the entries for the Menucofig. In this case:
+file configures the entries for the Menuconfig:
 ```bitbake
 config MCP3008_DRIVER
 	tristate "Device Driver for Microchip MCP3008"
 	help
 		MJMTek MCP3008 Driver	
 ```
-The Kconfig and Makefils in the parent (char) directory are then suitably modified to include the child  (mcpdriver) folder.
+The parent Kconfig file (in <i>char</i> directory is modified by adding:
+```bitbake
+source "drivers/char/mcpdriver/Kconfig"	
+```
+
+The Makefile in the parent directory is modified by adding: 
+```bitbake
+obj-$(CONFIG_MCP3008_DRIVER)	+= mcpdriver/	
+```
 
 The bbappend file https://github.com/MichaelMcGetrick/meta-stm32mp1-custom/blob/master/recipes-kernel/linux/linux-stm32mp_%25.bbappend is modified with: <br>
 ```bitbake
