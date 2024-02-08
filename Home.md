@@ -312,13 +312,24 @@ Figure 5.1 shows the use of a Digilent Analog Discovery 2 signal generator to pr
 <b>Figure 5.3: Circuit connections for MCP3008 ADC </b>
 <br>
 <br>
-It is useful to work with a loadable kernel module when regular changes are made to the module during the development stage. As a standalone module it can be built quickly and separatelyt from the kernel image and easily transferred to the target. However, when the module has been developed, and is stable, it is far more useful to compile the module as a built-in module. Then, the module can be configured as a part of the kernel configuration and added to the menuconfig facility. 
+It is useful to work with a loadable kernel module when regular changes are made to the module during the development stage. As a standalone module it can be built quickly and separately from the kernel image and easily transferred to the target. However, when the module has been developed, and is stable, it is far more useful to compile the module as a built-in module. Then, the module can be configured as a part of the kernel configuration and added to the menuconfig facility. 
 
 
 
 A patch has been implemented to add the driver to the kernel configuration and is located at <br>
 https://github.com/MichaelMcGetrick/meta-stm32mp1-custom/blob/master/recipes-kernel/linux/stm32mp1/0001-mcp-char-driver.patch .<br>
-<br>
+In order to create this patch, a git repo of the current kernel-source, found in the Yocto build directory, is first created.
+A suitable sub-folder within the drivers directory of the kernel source is then created (in this case mcpdriver under the char folder).
+The kernel souce code for the loadable kernel module is copied to this directory and then a Makefile and Kconfig file created. The Kconfig
+file configures the entries for the Menucofig. In this case:
+```bitbake
+config MCP3008_DRIVER
+	tristate "Device Driver for Microchip MCP3008"
+	help
+		MJMTek MCP3008 Driver	
+```
+The Kconfig and Makefils in the parent (char) directory are then suitably modified to include the child  (mcpdriver) folder.
+
 The bbappend file https://github.com/MichaelMcGetrick/meta-stm32mp1-custom/blob/master/recipes-kernel/linux/linux-stm32mp_%25.bbappend is modified with: <br>
 ```bitbake
 SRC_URI += "file://0001-mcp-char-driver.patch"
