@@ -337,7 +337,10 @@ The Makefile in the parent directory is modified by adding:
 ```bitbake
 obj-$(CONFIG_MCP3008_DRIVER)	+= mcpdriver/	
 ```
-
+The patch file may be created by:
+```bitbake
+git format-patch HEAD~1	
+```
 The bbappend file https://github.com/MichaelMcGetrick/meta-stm32mp1-custom/blob/master/recipes-kernel/linux/linux-stm32mp_%25.bbappend is modified with: <br>
 ```bitbake
 SRC_URI += "file://0001-mcp-char-driver.patch"
