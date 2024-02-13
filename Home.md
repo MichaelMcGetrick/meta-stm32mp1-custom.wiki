@@ -84,16 +84,7 @@ A complete description of WLAN kernel configuration for STM32MP13x and STM32MP15
 <br>
 
 #### **3.2  Enabling Wifi and building Wifi Firmware**
-To ensure that Wifi is enabled on the target, and that the correct Wifi firmware is installed, the following entries may be found in the custom_image.bb file located at meta-stm32-custom/recipes-core/images: 
-<br>
-```bitbake
-DISTRO_FEATURES:append = " wifi" 
-IMAGE_INSTALL:append = " linux-firmware-bluetooth-bcm4343" 
-IMAGE_INSTALL:append = " linux-firmware-bcm43430" 
-KERNEL_MODULE_AUTOLOAD +=  "brcmfmac" 
-```
-
-The Murata module also incorporates Bluetooth in the chipset, so the appropriate firmware must also be installed for this. In the target, the firmware files are placed in /lib/firmware/brcm. <br>
+To ensure that a Wifi interface is enabled on the target, the correct Wifi firmware needs to be installed. The OpenSTLinux Layer takes care of this. The Murata module also incorporates Bluetooth in the chipset, so the appropriate firmware must also be installed for this. In the target, the firmware files are placed in /lib/firmware/brcm. <br>
 
 <a id="wpa_pw"><h4>3.3  Configuring WLAN Network Access Credentials</h4></a>
 Before building the Linux image for the STM32157f-dk2 target, the access credentials for the WiFi access point need to be set. From the meta-stm32mp1-custom folder on the development machine, run the command:
