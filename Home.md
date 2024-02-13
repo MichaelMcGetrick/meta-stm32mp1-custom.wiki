@@ -274,7 +274,7 @@ To ensure that the kernel module is baked into the image, we add:
 ```bitbake
 IMAGE_INSTALL:append = " mcp3008-mod" 
 ```
-to the custom-image.bb file.
+to the conf/local.conf file in the build directory.
 
 The recipe file is located at:<br>
 https://github.com/MichaelMcGetrick/meta-stm32mp1-custom/blob/master/recipes-mcp/mcp3008-mod/mcp3008-mod_0.1.bb. 
