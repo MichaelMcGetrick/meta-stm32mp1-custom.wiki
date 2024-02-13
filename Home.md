@@ -199,13 +199,7 @@ https://github.com/MichaelMcGetrick/meta-stm32mp1-custom/blob/master/recipes-ker
 <br>
 
 #### **4.2 Running the I2C Tool i2cdetect**
-During development activity it is useful to check that the I2C bus is functioning properly. The Linux I2C tools are useful for this.
-The local.conf file in the build-mp1/conf directory provides
-```bitbake
-IMAGE_INSTALL:append = " i2c-tools" 
-```
-<br>
-in order to bake these tools into the Linux image. Figure 4.2 shows the output of running the <b>i2cdetect</b> facility on the target using the Linux Minicom facility.
+During development activity it is useful to check that the I2C bus is functioning properly. The Linux I2C tools are useful for this. Figure 4.2 shows the output of running the <b>i2cdetect</b> facility on the target using the Linux Minicom facility.
 <br>
 <br>
 <img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/i2cdetect_tool1.png" width=75% height=75%>
