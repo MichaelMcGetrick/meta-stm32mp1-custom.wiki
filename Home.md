@@ -96,8 +96,7 @@ providing the relevant values for SSID and PASSWORD. The placeholder network cod
 <br>
 <a id="systemd"><h4>3.4 Automatic configuration for Wifi at startup</h4></a>
 The preferred system initialisation process for the STM32mp13x and STM32mp15x board lines is systemd <a href="#4">[4]</a>. Systemd incorporates networkd which has an inbuilt DHCP client. <br>
-A recipe to install the network configuration file 51-wireless.network may be found in <a href="https://github.com/MichaelMcGetrick/meta-stm32mp1-custom/blob/master/recipes-core/systemd-conf/systemd-conf_%25.bbappend">systemd_conf_%.bbappend</a>. <br>
-Similarly, a recipe to install wpa_supplicant and configure the Wifi to start automatically on bootup may be found at <a href="https://github.com/MichaelMcGetrick/meta-stm32mp1-custom/blob/master/recipes-connectivity/wpa-supplicant/wpa-supplicant_%25.bbappend">wpa-supplicant_%.bbappend</a>. The recipe sets up a symbolic link to systemd/system/multi-user.target.wants/ directory to ensure that the service will be started.
+A recipe to install the required Wifi configuration files and allow Wifi to start automatically on bootup may be found at <a href="https://github.com/MichaelMcGetrick/meta-stm32mp1-custom/blob/master/recipes-connectivity/wpa-supplicant/wpa-supplicant_%25.bbappend">wpa-supplicant_%.bbappend</a>. The recipe sets up a symbolic link to systemd/system/multi-user.target.wants/ directory to ensure that the service will be started.
 <br>
 <br>
 
