@@ -203,7 +203,6 @@ During development activity it is useful to check that the I2C bus is functionin
 <br>
 <br>
 <img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/i2cdetect_tool1.png" width=75% height=75%>
-
 <b>Figure 4.2: Minicom Session with i2cdetect Tool showing i2c addresses for DS3231 Module</b>
 <br>
 <br>
