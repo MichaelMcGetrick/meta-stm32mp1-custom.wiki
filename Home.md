@@ -331,11 +331,6 @@ Figure 5.4 shows an entry for the MCP3008 driver within menuconfig allowing it t
 <img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/menuconfig_mcpdriver1.png" width=60% height=60%>
 <br>
 <b>Figure 5.4: Menuconfig listing driver for Microchip MCP3008 device</b>
-<b>
-<b>
-
-<video src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/stm32mp1_trace1.mp4" width="320" height="240" controls></video>
-
 
 
 
