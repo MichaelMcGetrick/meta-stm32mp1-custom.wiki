@@ -334,7 +334,7 @@ Figure 5.4 shows an entry for the MCP3008 driver within menuconfig allowing it t
 <b>
 <b>
 
-<video src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/stm32mp1_trace1.mp4" width="60%" height="60%" controls></video>
+<video src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/stm32mp1_trace1.mp4" width="320" height="240" controls></video>
 
 
 
