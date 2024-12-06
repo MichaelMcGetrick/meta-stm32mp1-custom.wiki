@@ -198,7 +198,7 @@ Running <b>i2cdetect -y 1</b> for this bus shows the i2c addresses of peripheral
 <br>
 
 #### **4.3 Running an I2C Application**
-Figure 4.3. shows the output of running the simple application <b>gettime</b>. The program reads registers at the RTC I2C address (0x68) every five seconds. The RTC facility also has a temperature sensor. The register associated with this sensor is read in addition to the date/time information. The recipe to install this application may be found in <a href="https://github.com/MichaelMcGetrick/meta-stm32mp1-custom/blob/master/recipes-apps/mytime/gettime_0.1.bb">gettime_0.1.bb</a>. The program is run with the test type configuration set to RTC_CLOCK in gettime.c. 
+Figure 4.3. shows the output of running the simple application <b>gettime</b>. The program reads registers at the RTC I2C address (0x68) every five seconds. The RTC facility also has a temperature sensor. The register associated with this sensor is read in addition to the date/time information. The recipe to install this application may be found in <a href="https://github.com/MichaelMcGetrick/meta-stm32mp1-custom/blob/master/recipes-apps/mytime/gettime_0.1.bb">gettime_0.1.bb</a>. The program is run with the test type configuration set to RTC_CLOCK in <a href="https://github.com/MichaelMcGetrick/meta-stm32mp1-custom/blob/master/recipes-apps/mytime/files/src/gettime.c">gettime.c</a>.
 <br>
 
  
