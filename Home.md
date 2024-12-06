@@ -335,20 +335,20 @@ Figure 5.5 shows the STM32MP157F-DK2 display receiving data from the MCP3008 ADC
 <b>Figure 5.5: STM32MP157F-DK2 Display with Sampled Data</b>
 <br>
 
-The frequency componenents in the signal are at 50Hz, 100Hz and 200Hz as seen by the Rigol FFT trace in Figure 5.6.    
+The frequency componnents in the signal are at 50Hz, 100Hz and 200Hz as seen by the Rigol FFT trace in Figure 5.6.    
 <br>
 <img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/rigol_fft_50_100_200Hz.png" width=60% height=60%>
 <br>
 <b>Figure 5.6: FFT Analysis of Sampled Signal Signal</b>
 <br>
 <br>
-The graphical display has been developed using the GTK Cairo grphics framework. A graphics test program has been developed and may be seen at xxxxxx.
+The graphical display has been developed using the GTK Cairo graphics framework. A graphics test program has been developed and may be seen at xxxxxx.
 A .png image of the display was programically produced whilst running the application and transferred from the embedded target to the development machine. The graphics display may be seen more clearly in Figure 5.7.
 <br>
 <img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/stm32mp157f-display_3.png" width=60% height=60%>
-<br>
 <b>Figure 5.7: Screenshot taken from gtk_cairo program</b>
 <br>
+The signal looks reasonable. However, it can be seen that the signal is rather sharp in places where it should be smoother and more rounded. A requested sampling rate of 2000Hz should be fine for a signal whose maximum frequency content is 200Hz - it certainly should meet the requirements of the Nyquist theorem for accurate analysis. However, as we shall see in the next article (ref), the sampling integrity begins to deteriorate significantly as we attempt to sample at higher and higher sample rates. 
 <br>
 
 
