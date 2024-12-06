@@ -345,9 +345,10 @@ The frequency componnents in the signal are at 50Hz, 100Hz and 200Hz as seen by 
 The graphical display has been developed using the GTK Cairo graphics framework. A graphics test program has been developed and may be seen at xxxxxx.
 A .png image of the display was programically produced whilst running the application and transferred from the embedded target to the development machine. The graphics display may be seen more clearly in Figure 5.7.
 <br>
+<br>
 <img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/stm32mp157f-display_3.png" width=60% height=60%>
 <b>Figure 5.7: Screenshot taken from gtk_cairo program</b>
-<br>
+
 The signal looks reasonable. However, it can be seen that the signal is rather sharp in places where it should be smoother and more rounded. A requested sampling rate of 2000Hz should be fine for a signal whose maximum frequency content is 200Hz - it certainly should meet the requirements of the Nyquist theorem for accurate analysis. However, as we shall see in the next article (ref), the sampling integrity begins to deteriorate significantly as we attempt to sample at higher and higher sample rates. 
 <br>
 
