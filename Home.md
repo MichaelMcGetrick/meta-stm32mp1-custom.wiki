@@ -330,18 +330,21 @@ Figure 5.4 shows an entry for the MCP3008 driver within menuconfig allowing it t
 <br>
 <br>
 #### **5.4 Sample and Display using GTK Cairo**
-Figure 5.5 shows the STM32MP157F-DK2 display receiving data from the MCP3008 ADC. The simulated is fed into the MCP3008 by the Digilent signal generator. 
-
+<br>
+Figure 5.5 shows the STM32MP157F-DK2 display receiving data from the MCP3008 ADC. The simulated data is fed into the MCP3008 from the Digilent signal generator at a requested sampling rate of 2000Hz. 
+<br>
 <img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/STM32MP157F-DK2-Setup.jpg" width=60% height=60%>
 <br>
 <b>Figure 5.5: STM32MP157F-DK2 Display showing sampled data from MCP3008</b>
-
-The recipe file is located at:<br>
-https://github.com/MichaelMcGetrick/meta-stm32mp1-custom/blob/master/recipes-mcp/mcp3008-mod/mcp3008-mod_0.1.bb. 
-<br>
-<br>
 <br>
 
+The frequency componenents in the signal are at 50Hz, 100Hz and 200Hz as seen by the Rigol FFT trace in Figure 5.6.    
+<br>
+<img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/rigol_fft_50_100_200Hz.png" width=60% height=60%>
+<br>
+<b>Figure 5.6: FFT Analysis of Sampled Signal Signal using the RIGOL Oscillocpe</b>
+<br>
+ 
 
 
 ### **References**
