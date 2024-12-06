@@ -325,10 +325,8 @@ Figure 5.4 shows an entry for the MCP3008 driver within menuconfig allowing it t
 <img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/menuconfig_mcpdriver1.png" width=60% height=60%>
 <br>
 <b>Figure 5.4: Menuconfig listing driver for Microchip MCP3008 device</b>
+<br>
 
-<br>
-<br>
-<br>
 #### **5.4 Sample and Display using GTK Cairo**
 Figure 5.5 shows the STM32MP157F-DK2 display receiving data from the MCP3008 ADC. The simulated data is fed into the MCP3008 from the Digilent signal generator at a requested sampling rate of 2000Hz. <br>
 <br>
@@ -341,7 +339,7 @@ The frequency componenents in the signal are at 50Hz, 100Hz and 200Hz as seen by
 <br>
 <img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/rigol_fft_50_100_200Hz.png" width=60% height=60%>
 <br>
-<b>Figure 5.6: FFT Analysis of Sampled Signal Signal using the RIGOL Oscillocpe</b>
+<b>Figure 5.6: FFT Analysis of Sampled Signal Signal</b>
 <br>
  
 
