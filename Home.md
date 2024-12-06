@@ -326,13 +326,13 @@ Figure 5.4 shows an entry for the MCP3008 driver within menuconfig allowing it t
 <br>
 <b>Figure 5.4: Menuconfig listing driver for Microchip MCP3008 device</b>
 <br>
-
+<br>
 #### **5.4 Sample and Display using GTK Cairo**
 Figure 5.5 shows the STM32MP157F-DK2 display receiving data from the MCP3008 ADC. The simulated data is fed into the MCP3008 from the Digilent signal generator at a requested sampling rate of 2000Hz. <br>
 <br>
 <img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/STM32MP157F-DK2-Setup.jpg" width=60% height=60%>
 <br>
-<b>Figure 5.5: STM32MP157F-DK2 Display showing sampled data from MCP3008</b>
+<b>Figure 5.5: STM32MP157F-DK2 Display with Sampled Data</b>
 <br>
 
 The frequency componenents in the signal are at 50Hz, 100Hz and 200Hz as seen by the Rigol FFT trace in Figure 5.6.    
@@ -341,7 +341,20 @@ The frequency componenents in the signal are at 50Hz, 100Hz and 200Hz as seen by
 <br>
 <b>Figure 5.6: FFT Analysis of Sampled Signal Signal</b>
 <br>
- 
+<br>
+The graphical display has been developed using the GTK Cairo grphics framework. A graphics test program has been developed and may be seen at xxxxxx.
+A .png image of the display was programically produced whilst running the application and transferred from the embedded target to the development machine. The graphics display may be seen more clearly in Figure 5.7.
+<br>
+<img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/stm32mp157f-display_3.png" width=60% height=60%>
+<br>
+<b>Figure 5.7: Screenshot taken from gtk_cairo program</b>
+<br>
+<br>
+
+
+
+   
+
 
 
 ### **References**
