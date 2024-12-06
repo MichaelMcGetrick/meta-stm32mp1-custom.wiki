@@ -326,14 +326,15 @@ Figure 5.4 shows an entry for the MCP3008 driver within menuconfig allowing it t
 <br>
 <b>Figure 5.4: Menuconfig listing driver for Microchip MCP3008 device</b>
 
+<br>
+<br>
+<br>
 #### **5.4 Sample and Display using GTK Cairo**
-In order to collect data, a custom loadable kernel module has been written (as an alternative to using spidev) and may be found at:<br>
-https://github.com/MichaelMcGetrick/meta-stm32mp1-custom/tree/master/recipes-mcp/mcp3008-mod/files. An accompanying Makefile is also provided that will be required by the Yocto recipe to build the kernel module.
-To ensure that the kernel module is baked into the image, we add:
-```bitbake
-IMAGE_INSTALL:append = " mcp3008-mod" 
-```
-to the conf/local.conf file in the build directory.
+Figure 5.5 shows the STM32MP157F-DK2 display receiving data from the MCP3008 ADC. The simulated is fed into the MCP3008 by the Digilent signal generator. 
+
+<img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/STM32MP157F-DK2-Setup.jpg" width=60% height=60%>
+<br>
+<b>Figure 5.5: STM32MP157F-DK2 Display showing sampled data from MCP3008</b>
 
 The recipe file is located at:<br>
 https://github.com/MichaelMcGetrick/meta-stm32mp1-custom/blob/master/recipes-mcp/mcp3008-mod/mcp3008-mod_0.1.bb. 
