@@ -346,7 +346,7 @@ The graphical display has been developed using the GTK Cairo graphics framework.
 A .png image of the display was programically produced whilst running the application and transferred from the embedded target to the development machine. The graphics display may be seen more clearly in Figure 5.7.
 <br>
 <br>
-<img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/stm32mp157f-display_3.png" width=60% height=60%>
+<img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/stm32mp157f-display_3.png" width=70% height=70%>
 <br>
 <b>Figure 5.7: Screenshot taken from <i>gtk_cairo</i> program</b>
 
