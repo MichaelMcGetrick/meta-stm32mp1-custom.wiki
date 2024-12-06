@@ -326,6 +326,20 @@ Figure 5.4 shows an entry for the MCP3008 driver within menuconfig allowing it t
 <br>
 <b>Figure 5.4: Menuconfig listing driver for Microchip MCP3008 device</b>
 
+#### **5.4 Sample and Display using GTK Cairo**
+In order to collect data, a custom loadable kernel module has been written (as an alternative to using spidev) and may be found at:<br>
+https://github.com/MichaelMcGetrick/meta-stm32mp1-custom/tree/master/recipes-mcp/mcp3008-mod/files. An accompanying Makefile is also provided that will be required by the Yocto recipe to build the kernel module.
+To ensure that the kernel module is baked into the image, we add:
+```bitbake
+IMAGE_INSTALL:append = " mcp3008-mod" 
+```
+to the conf/local.conf file in the build directory.
+
+The recipe file is located at:<br>
+https://github.com/MichaelMcGetrick/meta-stm32mp1-custom/blob/master/recipes-mcp/mcp3008-mod/mcp3008-mod_0.1.bb. 
+<br>
+<br>
+<br>
 
 
 
