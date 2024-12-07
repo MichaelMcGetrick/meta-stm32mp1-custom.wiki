@@ -335,7 +335,7 @@ Figure 5.5 shows the STM32MP157F-DK2 display receiving data from the MCP3008 ADC
 <b>Figure 5.5: STM32MP157F-DK2 Display with Sampled Data</b>
 <br>
 
-The frequency componnents in the signal are at 50Hz, 100Hz and 200Hz as seen by the Rigol FFT trace in Figure 5.6.    
+The frequency components in the signal are at 50Hz, 100Hz and 200Hz as seen by the Rigol FFT trace in Figure 5.6.    
 <br>
 <img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/rigol_fft_50_100_200Hz.png" width=60% height=60%>
 <br>
