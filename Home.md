@@ -339,7 +339,7 @@ The frequency components in the signal are at 50Hz, 100Hz and 200Hz as seen by t
 <br>
 <img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/rigol_fft_50_100_200Hz.png" width=60% height=60%>
 <br>
-<b>Figure 5.6: FFT Analysis of Sampled Signal Signal</b>
+<b>Figure 5.6: FFT Analysis of Sampled Signal</b>
 <br>
 <br>
 The graphical display has been developed using the GTK Cairo graphics framework. A graphics test program has been developed and the appplication recipe may be seen at
