@@ -2,7 +2,7 @@
 <br>
 <div align = "center">
    <img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/stm32mp157.png" width=50% height=50%>
-   <h6>STM32MP157F-DK2 Board with TFT/MIPI DSI Display</h6>
+   <h6>STM32MP157F-DK2 Board with Linux on Cortext A7</h6>
 </div>
 <br>
 
@@ -12,4 +12,4 @@ According to its datasheet, the MCP3008 analog to digital converter can sample a
  <b>fc = 18 * fs</b> 
 <br>
 <br>
-The datasheet implies that a device  running at 3.3 volts would deliver a maximum clock freqeuncy of 1.94MHz. For the purposes of this anaylis, we will consider a clock rate of 1MHz on the spi bus which is a safe rate preventing possible overclocking. Using the above formula, this would deliver a sample rate of around 55ksps In reality, due to the transfer requirements of three 8-bit words with the Linux Spi driver this will be reduced to around 41ksps (just under the standard audio sampling rate). The object of this analysis is to see whether our standard Linux, non real time, operating system is up to providing this degree of sampling delivery.  
+The datasheet implies that a device  running at 3.3 volts would deliver a maximum clock freqeuncy of 1.94MHz. For the purposes of this analysis, we will consider a clock rate of 1MHz on the spi bus which is a safe rate preventing possible overclocking at 3.3V. Using the above formula, this would deliver a sample rate of around 55ksps In reality, due to the transfer requirements of three 8-bit words with the Linux Spi driver this will be reduced to around 41ksps (just under the standard audio sampling rate). The object of this analysis is to see whether our standard Linux, non real time, operating system is up to providing this degree of sampling delivery.  
