@@ -38,6 +38,6 @@ When the kernel module interrupt function is triggered, it sends a flag to user 
 <br>
 For sampling with the MCP3008, it is seen that after a sampling rate of around 100Hz, the sampling integrity begins to significantly fall. At a sampling rate of 3000Hz, the sampling integrity falls to ~55%. This means that, for a given time interval, half of the expected observations (events) have not been realised. 
 <br>
-The black plot shows the integrity of calls to the delay function (used to realise the required sample rate) only - i.e. sampling with the MCP3008 has been omitted. We also see significant degradation in the ability of the delay system calls to respond in the required time. At a sample rate of 3000Hz, the delay integrity has dropped to around 73%; in other words, around 25% of the required delays have not been scheduled.
+The black plot shows the integrity of calls to the delay function (used to realise the required sample rate) only - i.e. sampling with the MCP3008 has been omitted. We also see significant degradation in the ability of the delay system calls to respond in the required time. At a sample rate of 3000Hz, the delay integrity has dropped to around 73%; in other words, around 25% of the required delays have not been scheduled. It is clear that both system delay algorithms and the Spi sampling process contribute to significant losso f sampling integrity.
 
   
