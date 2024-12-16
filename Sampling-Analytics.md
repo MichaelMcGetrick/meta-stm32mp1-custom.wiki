@@ -20,4 +20,7 @@ Figure 1.1 shows the results of sampling from the MCP3008 ADC. The y-axis shows 
 
 <b>Figure 1.1: Sampling Integrity with the MCP3008 Analog to Digital Converter </b>
 <br>
-<br>
+The sampling test is performed with the spi_test executable, details of which are provided at:
+ https://github.com/MichaelMcGetrick/meta-stm32mp1-custom/tree/master/recipes-apps/spi_test. 
+
+For sampling with the MCP3008, it is seen that after a sampling rate of around 100Hz, the sampling integrity begins to significantly fall. At a sampling rate of 3000Hz, the sampling integrity falls to ~55%. This means that, for a given time interval, half of the expected observations (events) have not been realised.  
