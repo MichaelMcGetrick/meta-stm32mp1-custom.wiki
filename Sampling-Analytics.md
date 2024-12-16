@@ -6,7 +6,7 @@
 </div>
 <br>
 
-According to its datasheet, the MCP3008 analog to digital converter can sample at a maximum rate of 200ksps. This is for the idealised case of a transfer of 18 bytes necessary for conveying a data sample and with a top clock speed of 3.6MHz for a device running on 5V power supply. According to the datasheet, the relation between clock frequency (fc) and sampling frequency (fs) is given by
+According to its <a id="7" href="https://www.alldatasheet.com/datasheet-pdf/pdf/112132/DALLAS/DS3231.html"> datasheet</a>, the MCP3008 analog to digital converter can sample at a maximum rate of 200ksps. This is for the idealised case of a transfer of 18 bytes necessary for conveying a data sample and with a top clock speed of 3.6MHz for a device running on 5V power supply. According to the datasheet, the relation between clock frequency (fc) and sampling frequency (fs) is given by
 <br>
 <br>
  <b>fc = 18 * fs</b> 
