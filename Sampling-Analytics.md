@@ -42,7 +42,7 @@ For sampling with the MCP3008, it is seen that after a sampling rate of around 1
 <br>
 The black plot shows the integrity of calls to the delay function (used to realise the required sample rate) only - i.e. sampling with the MCP3008 has been omitted. We also see significant degradation in the ability of the delay system calls to respond in the required time. At a sample rate of 3000Hz, the delay integrity has dropped to around 73%; in other words, around 25% of the required delays have not been scheduled. It is clear that both system delay algorithms and the Spi sampling process contribute to significant loss of sampling integrity.
 
-To analyse the issue further, we have used a RIGOL oscilloscope to trace the Chip Select (CS) and MOSI signals during fast looping - i.e. no system delays are put between spi sampling calls. Figure 1.2 shows the ;;;;;;  
+To analyse the issue further, we have used a RIGOL oscilloscope to trace the chip select (CS) and Mosi SPI signals during fast looping - i.e. no system delays are put between spi sampling calls. Figure 1.2 shows the two signals - the yellow trace is chip select (CS) and the blue trace is the Mosi data line.   
 
 <img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/spi-latency_cs_mosi.png" width=80% height=80%>
 
