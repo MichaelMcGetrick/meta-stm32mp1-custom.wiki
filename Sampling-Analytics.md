@@ -27,9 +27,8 @@ https://github.com/MichaelMcGetrick/meta-stm32mp1-custom/tree/master/recipes-app
 <br>
 <br>
 To minimise all non-essential code in the sampling loop, flagging of the test time interval was provided by an interrupt signal from the DS3231 Real Time Clock running in alarm mode. A Device Tree alarm-device node was set up to configure the required hardwareas can be seem from the following patch file:
-
-
-
+<br>
+[https://github.com/MichaelMcGetrick/meta-stm32mp1-custom/blob/master/recipes-kernel/linux/stm32mp1/0001-add-gpio-alarm-dts.patch](https://github.com/MichaelMcGetrick/meta-stm32mp1-custom/blob/master/recipes-kernel/linux/stm32mp1/0001-add-gpio-alarm-dts.patch)
 
 
   
