@@ -1,4 +1,4 @@
-## **1. Sampling with a standard Linux, non no real time system**
+## **1. Sampling with a standard Linux, non real time system**
 <br>
 <div align = "center">
    <img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/stm32mp157.png" width=50% height=50%>
