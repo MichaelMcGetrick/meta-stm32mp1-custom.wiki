@@ -61,6 +61,8 @@ Figure 1.2 show areas of significant latency. Firstly, around 55 microseconds of
 <br>
 It is clear that a standard Linux OS is not adequate to attain high sampling rates of the order of 40ksps with the MCP3008. The ethos behind hybrid embedded systems is that real time requirements are left to the MCU side. However, before we look at the sampling ability of the on-board Cortex M4 MPU, it is worth checking out modifying standard Linux with the PREEMPT_RT patch. STM has provided the package add-on,
 <br>
+<br>
 [X-LINUX-RT](https://wiki.st.com/stm32mpu/index.php?title=X-LINUX-RT_expansion_package&section=27)
+<br>
 <br> 
 which we will consider in the next section.   
