@@ -15,3 +15,9 @@ According to its <a id="7" href=https://www.alldatasheet.com/datasheet-pdf/pdf/3
 The datasheet implies that a device  running at 3.3V would deliver a maximum clock freqeuncy of 1.94MHz. For the purposes of this analysis, we will consider a clock rate of 1MHz on the spi bus which is a safe rate preventing possible overclocking at 3.3V. Using the above formula, this would deliver a sample rate of around 55ksps In reality, due to the transfer requirements of three 8-bit words with the Linux Spi driver this will be reduced to around 41ksps (just under the standard audio sampling rate). The object of this analysis is to see whether our standard Linux, non real time, operating system is up to providing this degree of sampling delivery.  
 <br>
 Figure 1.1 shows the results of sampling from the MCP3008 ADC. The y-axis shows the Sampling Integrity, defined as a percentage of the number of samples gathered in the test interval time to the expected number of samples to be observed during this time. The graph shows two plots.The red plot represents the MCP3008 sampling with a delay function of  the A sampling integrity of 100% implies that all of the expected sampling events have been observed.
+
+<img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/sampling_and_delayonly.png" width=73% height=73%>
+
+<b>Figure 1.1: Integrity of sampling with MCP3008 </b>
+<br>
+<br>
