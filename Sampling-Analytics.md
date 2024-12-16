@@ -21,6 +21,7 @@ Figure 1.1 shows the results of sampling from the MCP3008 ADC. The y-axis shows 
 <b>Figure 1.1: Sampling Integrity with the MCP3008 Analog to Digital Converter </b>
 <br>
 <br>
+<br>
 The sampling test is performed with the spi_test executable, details of which are provided at:
 <br> 
 https://github.com/MichaelMcGetrick/meta-stm32mp1-custom/tree/master/recipes-apps/spi_test. 
