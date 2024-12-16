@@ -4,4 +4,5 @@
 </div>
 <br>
 <br>
-The STM32MP157F-DK2 discovery board (as part of the STMicroelectronics STM32MP157 series) offers Arm Dual Cortex-A7 800 MHz, Arm Cort
+According to its datasheet, the MCP3008 analog to digital converter can sample at a maximum rate of 200kS/s. This is for the idealised case of a transfer of 18 bytes necessary for conveying a data sample and with a top clock speed of 3.6MHz. According to the datasheet, the relation between clock frequency and sampling frequency is given by
+ 
