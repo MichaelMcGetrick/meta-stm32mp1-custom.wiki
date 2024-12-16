@@ -1,9 +1,3 @@
-
-
-<div align = "center">
-   <img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/stm32mp157.png" width=50% height=50%>
-   <h6>STM32MP157F-DK2 Board with TFT/MIPI DSI Display</h6>
-</div>
 ## **1. Overview**
 ## **1. Sampling with a standard Linux, non no real time system  **
 <br>
