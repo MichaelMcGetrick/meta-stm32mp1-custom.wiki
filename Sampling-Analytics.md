@@ -34,10 +34,15 @@ The alarm interrupt is processed by a dedicated alarm driver kernel module:
 <br>
 [https://github.com/MichaelMcGetrick/meta-stm32mp1-custom/blob/master/recipes-alarm/alarm-mod/files/alarm_driver.c](https://github.com/MichaelMcGetrick/meta-stm32mp1-custom/blob/master/recipes-alarm/alarm-mod/files/alarm_driver.c)
 <br>
+<br>
 When the kernel module interrupt function is triggered, it sends a flag to user space.
 <br>
 For sampling with the MCP3008, it is seen that after a sampling rate of around 100Hz, the sampling integrity begins to significantly fall. At a sampling rate of 3000Hz, the sampling integrity falls to ~55%. This means that, for a given time interval, half of the expected observations (events) have not been realised. 
 <br>
-The black plot shows the integrity of calls to the delay function (used to realise the required sample rate) only - i.e. sampling with the MCP3008 has been omitted. We also see significant degradation in the ability of the delay system calls to respond in the required time. At a sample rate of 3000Hz, the delay integrity has dropped to around 73%; in other words, around 25% of the required delays have not been scheduled. It is clear that both system delay algorithms and the Spi sampling process contribute to significant losso f sampling integrity.
+The black plot shows the integrity of calls to the delay function (used to realise the required sample rate) only - i.e. sampling with the MCP3008 has been omitted. We also see significant degradation in the ability of the delay system calls to respond in the required time. At a sample rate of 3000Hz, the delay integrity has dropped to around 73%; in other words, around 25% of the required delays have not been scheduled. It is clear that both system delay algorithms and the Spi sampling process contribute to significant loss of sampling integrity.
 
-  
+To analyse the issue further, we have used a RIGOL oscilloscope to trace the Chip Select (CS) and MOSI signals during fast looping - i.e. no system delays are put between spi sampling calls. Figure 1.2 shows the ;;;;;;  
+
+<img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/spi-latency_cs_mosi.png" width=80% height=80%>
+
+<b>Figure 1.1: Chip Select and MOSI signals trace during fast looping </b>
