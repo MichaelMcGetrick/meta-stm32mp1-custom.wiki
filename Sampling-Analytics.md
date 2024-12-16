@@ -16,7 +16,7 @@ The datasheet implies that a device  running at 3.3V would deliver a maximum clo
 <br>
 Figure 1.1 shows the results of sampling from the MCP3008 ADC. The y-axis shows the ___Sampling Integrity___, defined as a percentage of the number of samples gathered in the test interval time to the expected number of samples to be observed during this time. The graph shows two plots.The red plot represents the MCP3008 sampling with a suitable delay function to provide the requested sample rate. The black plot represents the integrity of the delay function.  For both plots, a sampling integrity of 100% implies that all of the expected events have been observed; in the language of real-time, all events have realised their deadline.
 
-<img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/sampling_and_delayonly.png" width=73% height=73%>
+<img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/sampling_and_delayonly.png" width=80% height=80%>
 
 <b>Figure 1.1: Sampling Integrity with the MCP3008 Analog to Digital Converter </b>
 <br>
