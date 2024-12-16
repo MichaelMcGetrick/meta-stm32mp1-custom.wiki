@@ -47,3 +47,10 @@ To analyse the issue further, we have used a RIGOL oscilloscope to trace the chi
 <img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/spi-latency_cs_mosi.png" width=80% height=80%>
 
 <b>Figure 1.1: Chip Select and MOSI signals trace during fast looping </b>
+<br>
+the CS trace shows that there is a time interval of around 200 microseconds between sample transfer calls. This provides an effective maximum sampling rate of around 5000Hz, as can be seen in Figure 1.3 where running spi_test in maximum sample rate mode shows a mximum sample rate of 
+
+<img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/fast_looping_sampling.png" width=80% height=80%>
+
+<b>Figure 1.3: Maximum sampling rate attained during fast looping </b>
+<br>
