@@ -42,6 +42,12 @@ The alarm interrupt is processed by a dedicated alarm driver kernel module:
 [https://github.com/MichaelMcGetrick/meta-stm32mp1-custom/blob/master/recipes-alarm/alarm-mod/files/alarm_driver.c](https://github.com/MichaelMcGetrick/meta-stm32mp1-custom/blob/master/recipes-alarm/alarm-mod/files/alarm_driver.c)
 <br>
 <br>
+To ensure we bake the kernel into the image, we add
+```bitbake
+IMAGE_INSTALL:append = " alarm-mod" 
+```
+to the conf/local.conf file in the build directory.
+
 The interrupt pin of the DS3231 is connected to GPIO pin PA8 on the STM32MP157F-DK2, and an interrupt handler configured for this pin in the alarm driver. When the kernel module interrupt function is triggered, it sends a flag to user space.
 <br>
 For sampling with the MCP3008, it is seen that after a sampling rate of around 100Hz, the sampling integrity begins to significantly fall. At a sampling rate of 3000Hz, the sampling integrity falls to ~55%. This means that, for a given time interval, half of the expected observations (events) have not been realised thus reducing the effective sampling rate to around 1500Hz.  
