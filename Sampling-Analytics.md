@@ -25,6 +25,11 @@ Figure 1.1 shows the results of sampling from the MCP3008 ADC. The y-axis shows 
 The sampling test is performed with the spi_test executable, details of which are provided at:
 <br> 
 https://github.com/MichaelMcGetrick/meta-stm32mp1-custom/tree/master/recipes-apps/spi_test. 
+We add
+```bitbake
+IMAGE_INSTALL:append = " spitest" 
+```
+added to the conf/local.conf file in the build directory.
 <br>
 <br>
 To minimise code in the sampling loop (for example time keeping algorithms), flagging of the test time interval was provided by an interrupt signal from the DS3231 Real Time Clock running in alarm mode. A Device Tree alarm-device node was set up to configure the required hardware, as can be seen from the following patch file:
