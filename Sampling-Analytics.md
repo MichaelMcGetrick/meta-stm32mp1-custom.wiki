@@ -29,7 +29,7 @@ We add
 ```bitbake
 IMAGE_INSTALL:append = " spitest" 
 ```
-added to the conf/local.conf file in the build directory.
+to the conf/local.conf file in the build directory.
 <br>
 <br>
 To minimise code in the sampling loop (for example time keeping algorithms), flagging of the test time interval was provided by an interrupt signal from the DS3231 Real Time Clock running in alarm mode. A Device Tree alarm-device node was set up to configure the required hardware, as can be seen from the following patch file:
