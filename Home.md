@@ -269,6 +269,9 @@ To ensure that the application is baked into the image, we add:
 <br>
 IMAGE_INSTALL:append = " spiapp" 
 <br>
+```bitbake
+IMAGE_INSTALL:append = " spiapp" 
+```
 to the conf/local.conf file in the build directory.
 
 
