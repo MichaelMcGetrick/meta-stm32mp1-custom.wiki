@@ -266,9 +266,7 @@ https://github.com/MichaelMcGetrick/meta-stm32mp1-custom/blob/master/recipes-mcp
 <br>
 <br>
 To ensure that the application is baked into the image, we add:
-<br>
-IMAGE_INSTALL:append = " spiapp" 
-<br>
+
 ```bitbake
 IMAGE_INSTALL:append = " spiapp" 
 ```
