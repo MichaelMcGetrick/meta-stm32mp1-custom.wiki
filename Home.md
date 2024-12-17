@@ -209,6 +209,11 @@ Figure 4.3. shows the output of running the simple application <b>gettime</b>. T
 
 <br>
 <br>
+To ensure that the application is baked into the image, add:
+```bitbake
+IMAGE_INSTALL:append = " gettime" 
+```
+to the conf/local.conf file in the build directory.
 
 
 
