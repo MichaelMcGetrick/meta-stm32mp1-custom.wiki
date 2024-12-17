@@ -359,6 +359,11 @@ The graphical display has been developed using the GTK Cairo graphics framework.
 <br> 
 https://github.com/MichaelMcGetrick/meta-stm32mp1-custom/blob/master/recipes-apps/gtk-cairo/gtk-cairo_0.1.bb
 <br>
+and
+```bitbake
+IMAGE_INSTALL:append = " gtk-cairo" 
+```
+added to the conf/local.conf file in the build directory.
 A PNG image of the display was programically produced whilst running the application and transferred from the embedded target to the development machine. The graphics display may be seen more clearly in Figure 5.7.
 <br>
 <br>
