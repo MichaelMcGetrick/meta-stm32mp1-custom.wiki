@@ -42,7 +42,7 @@ The alarm interrupt is processed by a dedicated alarm driver kernel module:
 [https://github.com/MichaelMcGetrick/meta-stm32mp1-custom/blob/master/recipes-alarm/alarm-mod/files/alarm_driver.c](https://github.com/MichaelMcGetrick/meta-stm32mp1-custom/blob/master/recipes-alarm/alarm-mod/files/alarm_driver.c)
 <br>
 <br>
-To ensure we bake the kernel into the image, we add
+To ensure we bake the module into the image, we add
 ```bitbake
 IMAGE_INSTALL:append = " alarm-mod" 
 ```
