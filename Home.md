@@ -210,7 +210,6 @@ Figure 4.3. shows the output of running the simple application <b>gettime</b>. T
 <br>
 <br>
 To ensure that the application is baked into the image, add:
-<br>
 ```bitbake
 IMAGE_INSTALL:append = " gettime" 
 ```
